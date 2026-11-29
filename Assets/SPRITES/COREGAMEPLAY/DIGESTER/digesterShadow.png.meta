@@ -1,0 +1,2158 @@
+fileFormatVersion: 2
+guid: 43c4b320e0df38443a6e33a020d72a09
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5701394886385689005
+    second: digesterShadow_0
+  - first:
+      213: -7469553952350603809
+    second: digesterShadow_1
+  - first:
+      213: 1065708266780472643
+    second: digesterShadow_2
+  - first:
+      213: -8998077338053409542
+    second: digesterShadow_3
+  - first:
+      213: -473725869291691407
+    second: digesterShadow_4
+  - first:
+      213: -4609946870885736584
+    second: digesterShadow_5
+  - first:
+      213: 6994598328972665666
+    second: digesterShadow_6
+  - first:
+      213: -1170685261814114792
+    second: digesterShadow_7
+  - first:
+      213: 8370784246394489613
+    second: digesterShadow_8
+  - first:
+      213: 7194016238714117710
+    second: digesterShadow_9
+  - first:
+      213: 5441209837657246865
+    second: digesterShadow_10
+  - first:
+      213: 8767545195201939657
+    second: digesterShadow_11
+  - first:
+      213: 9164011556640652566
+    second: digesterShadow_12
+  - first:
+      213: 5038361065884481494
+    second: digesterShadow_13
+  - first:
+      213: 5728955030677209849
+    second: digesterShadow_14
+  - first:
+      213: 2922351016585691717
+    second: digesterShadow_15
+  - first:
+      213: 6919342819144516705
+    second: digesterShadow_16
+  - first:
+      213: 5957267513184320133
+    second: digesterShadow_17
+  - first:
+      213: -6444696853823275558
+    second: digesterShadow_18
+  - first:
+      213: 719407683439615655
+    second: digesterShadow_19
+  - first:
+      213: 4196280410132749041
+    second: digesterShadow_20
+  - first:
+      213: 1795734514078627571
+    second: digesterShadow_21
+  - first:
+      213: -4043168428047613914
+    second: digesterShadow_22
+  - first:
+      213: -5464068511802710708
+    second: digesterShadow_23
+  - first:
+      213: -2123651545533318305
+    second: digesterShadow_24
+  - first:
+      213: -4964818715886284954
+    second: digesterShadow_25
+  - first:
+      213: -2619611557353201475
+    second: digesterShadow_26
+  - first:
+      213: -2632564288363310423
+    second: digesterShadow_27
+  - first:
+      213: -5492788653630303318
+    second: digesterShadow_28
+  - first:
+      213: 5005539169434819525
+    second: digesterShadow_29
+  - first:
+      213: -9026078287524757060
+    second: digesterShadow_30
+  - first:
+      213: -3614436307155903071
+    second: digesterShadow_31
+  - first:
+      213: -6661470732889030587
+    second: digesterShadow_32
+  - first:
+      213: -3012165889048920983
+    second: digesterShadow_33
+  - first:
+      213: -3413296261238892825
+    second: digesterShadow_34
+  - first:
+      213: -1238472233564792821
+    second: digesterShadow_35
+  - first:
+      213: 8799200191905169115
+    second: digesterShadow_36
+  - first:
+      213: -1200255496605792100
+    second: digesterShadow_37
+  - first:
+      213: 5438864057186170516
+    second: digesterShadow_38
+  - first:
+      213: -3589956294949082688
+    second: digesterShadow_39
+  - first:
+      213: 2846444208071393613
+    second: digesterShadow_40
+  - first:
+      213: 1098220169278370216
+    second: digesterShadow_41
+  - first:
+      213: 3197659715604635425
+    second: digesterShadow_42
+  - first:
+      213: 4652618068407517879
+    second: digesterShadow_43
+  - first:
+      213: -2054765100234506994
+    second: digesterShadow_44
+  - first:
+      213: 4060039580482059665
+    second: digesterShadow_45
+  - first:
+      213: 4795637659161384904
+    second: digesterShadow_46
+  - first:
+      213: 1326366908413273011
+    second: digesterShadow_47
+  - first:
+      213: -7011821336127163472
+    second: digesterShadow_48
+  - first:
+      213: -3515875243640070056
+    second: digesterShadow_49
+  - first:
+      213: 1758925265539296974
+    second: digesterShadow_50
+  - first:
+      213: 3886573970568711486
+    second: digesterShadow_51
+  - first:
+      213: -4443739719821156165
+    second: digesterShadow_52
+  - first:
+      213: 488151498738617146
+    second: digesterShadow_53
+  - first:
+      213: -6762630340044303360
+    second: digesterShadow_54
+  - first:
+      213: -7161625363130615788
+    second: digesterShadow_55
+  - first:
+      213: 7337316731713488042
+    second: digesterShadow_56
+  - first:
+      213: -1747127203970256798
+    second: digesterShadow_57
+  - first:
+      213: -1670820267964671088
+    second: digesterShadow_58
+  - first:
+      213: 7102289938773670841
+    second: digesterShadow_59
+  - first:
+      213: 7966354859618340224
+    second: digesterShadow_60
+  - first:
+      213: -4880602797680987493
+    second: digesterShadow_61
+  - first:
+      213: 3345941286498735852
+    second: digesterShadow_62
+  - first:
+      213: 5386269703989475930
+    second: digesterShadow_63
+  - first:
+      213: 6307869700573120865
+    second: digesterShadow_64
+  - first:
+      213: -8432902833796749936
+    second: digesterShadow_65
+  - first:
+      213: -343756511666041058
+    second: digesterShadow_66
+  - first:
+      213: 271977891762834007
+    second: digesterShadow_67
+  - first:
+      213: -8629558206368231529
+    second: digesterShadow_68
+  - first:
+      213: 6669354714060073536
+    second: digesterShadow_69
+  - first:
+      213: -1133888729842199574
+    second: digesterShadow_70
+  - first:
+      213: 8498977476936814498
+    second: digesterShadow_71
+  - first:
+      213: -9156349306377519840
+    second: digesterShadow_72
+  - first:
+      213: -275891483392316679
+    second: digesterShadow_73
+  - first:
+      213: -2386875162582331153
+    second: digesterShadow_74
+  - first:
+      213: 2135917769558078479
+    second: digesterShadow_75
+  - first:
+      213: -8442740490498710431
+    second: digesterShadow_76
+  - first:
+      213: -8028132119864969931
+    second: digesterShadow_77
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: digesterShadow_0
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 175
+        width: 66
+        height: 92
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da16f3f117c6f1f40800000000000000
+      internalID: 5701394886385689005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_1
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 835
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd5f6877140d65890800000000000000
+      internalID: -7469553952350603809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_2
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 835
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 345b5a3b5082ace00800000000000000
+      internalID: 1065708266780472643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_3
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 835
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af485dbb558602380800000000000000
+      internalID: -8998077338053409542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_4
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 835
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 172a4ffe4dcfc69f0800000000000000
+      internalID: -473725869291691407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_5
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 835
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87f9e67debd2600c0800000000000000
+      internalID: -4609946870885736584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_6
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 835
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 243e4f80f1ec11160800000000000000
+      internalID: 6994598328972665666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_7
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 835
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 816d8c9f4f3e0cfe0800000000000000
+      internalID: -1170685261814114792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_8
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 815
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0b87c9fbeffa2470800000000000000
+      internalID: 8370784246394489613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_9
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 815
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4e52f057a746d360800000000000000
+      internalID: 7194016238714117710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_10
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 815
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19ccbe1c48f038b40800000000000000
+      internalID: 5441209837657246865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_11
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 815
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c8c13017e39ca970800000000000000
+      internalID: 8767545195201939657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_12
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 815
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61df32f25fb1d2f70800000000000000
+      internalID: 9164011556640652566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_13
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 815
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d7f33ee1badbe540800000000000000
+      internalID: 5038361065884481494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_14
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 815
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f2c3b14f36518f40800000000000000
+      internalID: 5728955030677209849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_15
+      rect:
+        serializedVersion: 2
+        x: 1252
+        y: 815
+        width: 28
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 542879c24c64e8820800000000000000
+      internalID: 2922351016585691717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_16
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 675
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 164424e32a1760060800000000000000
+      internalID: 6919342819144516705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_17
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 675
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58a73538d377ca250800000000000000
+      internalID: 5957267513184320133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_18
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 675
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: add39ce5b56df86a0800000000000000
+      internalID: -6444696853823275558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_19
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 675
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aeda1cf979dbf900800000000000000
+      internalID: 719407683439615655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_20
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 675
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fa94e7dcce2c3a30800000000000000
+      internalID: 4196280410132749041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_21
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 675
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f6b09eb60bbbe810800000000000000
+      internalID: 1795734514078627571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_22
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 675
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 620c52f7cb7c3e7c0800000000000000
+      internalID: -4043168428047613914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_23
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 655
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c452a9d63aabb24b0800000000000000
+      internalID: -5464068511802710708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_24
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 655
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5bf6c1cb264782e0800000000000000
+      internalID: -2123651545533318305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_25
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 655
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f0361ceab691bb0800000000000000
+      internalID: -4964818715886284954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_26
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 655
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db0647afa2545abd0800000000000000
+      internalID: -2619611557353201475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_27
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 655
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a2d9b74ab0477bd0800000000000000
+      internalID: -2632564288363310423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_28
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 655
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa3d11252d1b5c3b0800000000000000
+      internalID: -5492788653630303318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_29
+      rect:
+        serializedVersion: 2
+        x: 1252
+        y: 655
+        width: 28
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cb5777aa5f377540800000000000000
+      internalID: 5005539169434819525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_30
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 515
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb18835ae9decb280800000000000000
+      internalID: -9026078287524757060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_31
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 515
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ad92b82451f6ddc0800000000000000
+      internalID: -3614436307155903071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_32
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 515
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5400d7499a3bd83a0800000000000000
+      internalID: -6661470732889030587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_33
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 515
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96cb0b24513a236d0800000000000000
+      internalID: -3012165889048920983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_34
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 515
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e6dfa3822981a0d0800000000000000
+      internalID: -3413296261238892825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_35
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 515
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b089f26b01010dee0800000000000000
+      internalID: -1238472233564792821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_36
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 495
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bde7e0254f90d1a70800000000000000
+      internalID: 8799200191905169115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_37
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 495
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c980a1d2cf5d75fe0800000000000000
+      internalID: -1200255496605792100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_38
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 495
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 496b83e2b0aba7b40800000000000000
+      internalID: 5438864057186170516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_39
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 495
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c9e16825c9ed2ec0800000000000000
+      internalID: -3589956294949082688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_40
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 495
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4140171de9908720800000000000000
+      internalID: 2846444208071393613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_41
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 495
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a1b103ec69ad3f00800000000000000
+      internalID: 1098220169278370216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_42
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 355
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12fd035c19e506c20800000000000000
+      internalID: 3197659715604635425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_43
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 355
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b28efa8b7b619040800000000000000
+      internalID: 4652618068407517879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_44
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 355
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0df6a727020c73e0800000000000000
+      internalID: -2054765100234506994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_45
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 355
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19db8a8cc78285830800000000000000
+      internalID: 4060039580482059665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_46
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 355
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c7dcc9ea078d8240800000000000000
+      internalID: 4795637659161384904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_47
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 355
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b36ec10da3386210800000000000000
+      internalID: 1326366908413273011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_48
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 335
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3b2af15a101be90800000000000000
+      internalID: -7011821336127163472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_49
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 335
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8506e34081a153fc0800000000000000
+      internalID: -3515875243640070056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_50
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 335
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eceede6b535f86810800000000000000
+      internalID: 1758925265539296974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_51
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 335
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3d070d2f62efe530800000000000000
+      internalID: 3886573970568711486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_52
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 335
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb024cdc44aa452c0800000000000000
+      internalID: -4443739719821156165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_53
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 335
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3bc3e6a33346c600800000000000000
+      internalID: 488151498738617146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_54
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 195
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0045162298f4622a0800000000000000
+      internalID: -6762630340044303360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_55
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 195
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 418fb281dabcc9c90800000000000000
+      internalID: -7161625363130615788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_56
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 195
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa4005651b263d560800000000000000
+      internalID: 7337316731713488042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_57
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 195
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2607eed8015f0c7e0800000000000000
+      internalID: -1747127203970256798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_58
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 195
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09b517491dd00d8e0800000000000000
+      internalID: -1670820267964671088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_59
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 195
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bb7f6cd117609260800000000000000
+      internalID: 7102289938773670841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_60
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 175
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d024a898d2e8e60800000000000000
+      internalID: 7966354859618340224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_61
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 175
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9272723d9d944cb0800000000000000
+      internalID: -4880602797680987493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_62
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 175
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce6121d5fdb2f6e20800000000000000
+      internalID: 3345941286498735852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_63
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 175
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5abdb212cfdfba40800000000000000
+      internalID: 5386269703989475930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_64
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 175
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1694c18721e0a8750800000000000000
+      internalID: 6307869700573120865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_65
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 175
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 095e8265d8f48fa80800000000000000
+      internalID: -8432902833796749936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_66
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 35
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1f0be0264bba3bf0800000000000000
+      internalID: -343756511666041058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_67
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 35
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75a8849937246c300800000000000000
+      internalID: 271977891762834007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_68
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 35
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79f4ddc5886ad3880800000000000000
+      internalID: -8629558206368231529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_69
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 35
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04aa0a4d6ce4e8c50800000000000000
+      internalID: 6669354714060073536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_70
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 35
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae3dfe2353e9340f0800000000000000
+      internalID: -1133888729842199574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_71
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 35
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af4dda5cfe62f570800000000000000
+      internalID: 8498977476936814498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_72
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 15
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02d39f971dc1ee080800000000000000
+      internalID: -9156349306377519840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_73
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 15
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fa68d75826db2cf0800000000000000
+      internalID: -275891483392316679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_74
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 15
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe0d3139fad10eed0800000000000000
+      internalID: -2386875162582331153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_75
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 15
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0434f315ed44ad10800000000000000
+      internalID: 2135917769558078479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_76
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 15
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1646405614c55da80800000000000000
+      internalID: -8442740490498710431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digesterShadow_77
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 15
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5357b813f58569090800000000000000
+      internalID: -8028132119864969931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f313eb80fbf8dd947b8f37cd702b1110
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      digesterShadow_0: 5701394886385689005
+      digesterShadow_1: -7469553952350603809
+      digesterShadow_10: 5441209837657246865
+      digesterShadow_11: 8767545195201939657
+      digesterShadow_12: 9164011556640652566
+      digesterShadow_13: 5038361065884481494
+      digesterShadow_14: 5728955030677209849
+      digesterShadow_15: 2922351016585691717
+      digesterShadow_16: 6919342819144516705
+      digesterShadow_17: 5957267513184320133
+      digesterShadow_18: -6444696853823275558
+      digesterShadow_19: 719407683439615655
+      digesterShadow_2: 1065708266780472643
+      digesterShadow_20: 4196280410132749041
+      digesterShadow_21: 1795734514078627571
+      digesterShadow_22: -4043168428047613914
+      digesterShadow_23: -5464068511802710708
+      digesterShadow_24: -2123651545533318305
+      digesterShadow_25: -4964818715886284954
+      digesterShadow_26: -2619611557353201475
+      digesterShadow_27: -2632564288363310423
+      digesterShadow_28: -5492788653630303318
+      digesterShadow_29: 5005539169434819525
+      digesterShadow_3: -8998077338053409542
+      digesterShadow_30: -9026078287524757060
+      digesterShadow_31: -3614436307155903071
+      digesterShadow_32: -6661470732889030587
+      digesterShadow_33: -3012165889048920983
+      digesterShadow_34: -3413296261238892825
+      digesterShadow_35: -1238472233564792821
+      digesterShadow_36: 8799200191905169115
+      digesterShadow_37: -1200255496605792100
+      digesterShadow_38: 5438864057186170516
+      digesterShadow_39: -3589956294949082688
+      digesterShadow_4: -473725869291691407
+      digesterShadow_40: 2846444208071393613
+      digesterShadow_41: 1098220169278370216
+      digesterShadow_42: 3197659715604635425
+      digesterShadow_43: 4652618068407517879
+      digesterShadow_44: -2054765100234506994
+      digesterShadow_45: 4060039580482059665
+      digesterShadow_46: 4795637659161384904
+      digesterShadow_47: 1326366908413273011
+      digesterShadow_48: -7011821336127163472
+      digesterShadow_49: -3515875243640070056
+      digesterShadow_5: -4609946870885736584
+      digesterShadow_50: 1758925265539296974
+      digesterShadow_51: 3886573970568711486
+      digesterShadow_52: -4443739719821156165
+      digesterShadow_53: 488151498738617146
+      digesterShadow_54: -6762630340044303360
+      digesterShadow_55: -7161625363130615788
+      digesterShadow_56: 7337316731713488042
+      digesterShadow_57: -1747127203970256798
+      digesterShadow_58: -1670820267964671088
+      digesterShadow_59: 7102289938773670841
+      digesterShadow_6: 6994598328972665666
+      digesterShadow_60: 7966354859618340224
+      digesterShadow_61: -4880602797680987493
+      digesterShadow_62: 3345941286498735852
+      digesterShadow_63: 5386269703989475930
+      digesterShadow_64: 6307869700573120865
+      digesterShadow_65: -8432902833796749936
+      digesterShadow_66: -343756511666041058
+      digesterShadow_67: 271977891762834007
+      digesterShadow_68: -8629558206368231529
+      digesterShadow_69: 6669354714060073536
+      digesterShadow_7: -1170685261814114792
+      digesterShadow_70: -1133888729842199574
+      digesterShadow_71: 8498977476936814498
+      digesterShadow_72: -9156349306377519840
+      digesterShadow_73: -275891483392316679
+      digesterShadow_74: -2386875162582331153
+      digesterShadow_75: 2135917769558078479
+      digesterShadow_76: -8442740490498710431
+      digesterShadow_77: -8028132119864969931
+      digesterShadow_8: 8370784246394489613
+      digesterShadow_9: 7194016238714117710
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

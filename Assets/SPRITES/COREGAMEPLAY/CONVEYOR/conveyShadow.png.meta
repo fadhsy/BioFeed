@@ -1,0 +1,3666 @@
+fileFormatVersion: 2
+guid: d0b8e7bda89d71440b4aa87b3b483d8b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3969182918899760933
+    second: conveyShadow_0
+  - first:
+      213: -4161715978868607807
+    second: conveyShadow_1
+  - first:
+      213: -8483267068432069111
+    second: conveyShadow_2
+  - first:
+      213: 8003164134019981174
+    second: conveyShadow_3
+  - first:
+      213: 302682545809131011
+    second: conveyShadow_4
+  - first:
+      213: 6429578358547600911
+    second: conveyShadow_5
+  - first:
+      213: 4822029975514074876
+    second: conveyShadow_6
+  - first:
+      213: -3743818983872886153
+    second: conveyShadow_7
+  - first:
+      213: -916296355718817880
+    second: conveyShadow_8
+  - first:
+      213: -5586939248456699328
+    second: conveyShadow_9
+  - first:
+      213: 841376642253708157
+    second: conveyShadow_10
+  - first:
+      213: 1889934047677219291
+    second: conveyShadow_11
+  - first:
+      213: 7896962105337881515
+    second: conveyShadow_12
+  - first:
+      213: -6205346770354980286
+    second: conveyShadow_13
+  - first:
+      213: 2660090539336713304
+    second: conveyShadow_14
+  - first:
+      213: 299341536617125057
+    second: conveyShadow_15
+  - first:
+      213: -6582251873240074622
+    second: conveyShadow_16
+  - first:
+      213: 6654692664745087966
+    second: conveyShadow_17
+  - first:
+      213: -6491023137966822937
+    second: conveyShadow_18
+  - first:
+      213: 8714035675460398234
+    second: conveyShadow_19
+  - first:
+      213: -6383068419781695340
+    second: conveyShadow_20
+  - first:
+      213: 2157048876939353314
+    second: conveyShadow_21
+  - first:
+      213: 2183790594531558624
+    second: conveyShadow_22
+  - first:
+      213: 586013126675161131
+    second: conveyShadow_23
+  - first:
+      213: 3823413983757361733
+    second: conveyShadow_24
+  - first:
+      213: 5148864685993336383
+    second: conveyShadow_25
+  - first:
+      213: -4309140687626119318
+    second: conveyShadow_26
+  - first:
+      213: 6528227326956240490
+    second: conveyShadow_27
+  - first:
+      213: -3761934036225014278
+    second: conveyShadow_28
+  - first:
+      213: 841056073517823549
+    second: conveyShadow_29
+  - first:
+      213: -8925029897041941371
+    second: conveyShadow_30
+  - first:
+      213: 2650962337442238728
+    second: conveyShadow_31
+  - first:
+      213: -1090866140992730723
+    second: conveyShadow_32
+  - first:
+      213: 8964216235533936785
+    second: conveyShadow_33
+  - first:
+      213: -2351009226310228333
+    second: conveyShadow_34
+  - first:
+      213: -1645846218432880126
+    second: conveyShadow_35
+  - first:
+      213: -6166509575235391786
+    second: conveyShadow_36
+  - first:
+      213: -8061365737931723510
+    second: conveyShadow_37
+  - first:
+      213: 2064397331353235087
+    second: conveyShadow_38
+  - first:
+      213: -5754173819906206395
+    second: conveyShadow_39
+  - first:
+      213: -6343640214752259202
+    second: conveyShadow_40
+  - first:
+      213: 1010635426309612287
+    second: conveyShadow_41
+  - first:
+      213: 5607653504762640183
+    second: conveyShadow_42
+  - first:
+      213: -5967512780750037749
+    second: conveyShadow_43
+  - first:
+      213: 2077405219433391042
+    second: conveyShadow_44
+  - first:
+      213: -8264044498385633956
+    second: conveyShadow_45
+  - first:
+      213: -2588613218799278171
+    second: conveyShadow_46
+  - first:
+      213: 6971615460675709930
+    second: conveyShadow_47
+  - first:
+      213: -6961583427654755409
+    second: conveyShadow_48
+  - first:
+      213: 4764512572304736690
+    second: conveyShadow_49
+  - first:
+      213: 3483065224853112533
+    second: conveyShadow_50
+  - first:
+      213: -8100463399264816668
+    second: conveyShadow_51
+  - first:
+      213: -7617705599105041404
+    second: conveyShadow_52
+  - first:
+      213: -935670287404398922
+    second: conveyShadow_53
+  - first:
+      213: -5293407611570695807
+    second: conveyShadow_54
+  - first:
+      213: 6884811973780197800
+    second: conveyShadow_55
+  - first:
+      213: -7574469176209868391
+    second: conveyShadow_56
+  - first:
+      213: 7399815301759434879
+    second: conveyShadow_57
+  - first:
+      213: 4240947315186695586
+    second: conveyShadow_58
+  - first:
+      213: 3652450441058078077
+    second: conveyShadow_59
+  - first:
+      213: 2665940905598957185
+    second: conveyShadow_60
+  - first:
+      213: -1816692390089968052
+    second: conveyShadow_61
+  - first:
+      213: 6290002580975801807
+    second: conveyShadow_62
+  - first:
+      213: -5583851447486885571
+    second: conveyShadow_63
+  - first:
+      213: 8474078949612938074
+    second: conveyShadow_64
+  - first:
+      213: 5663959145049771780
+    second: conveyShadow_65
+  - first:
+      213: -2411811961276842733
+    second: conveyShadow_66
+  - first:
+      213: 2007724316234962634
+    second: conveyShadow_67
+  - first:
+      213: -5877345087209343935
+    second: conveyShadow_68
+  - first:
+      213: 497711847946783872
+    second: conveyShadow_69
+  - first:
+      213: -8080470190438793999
+    second: conveyShadow_70
+  - first:
+      213: -4330927737427580482
+    second: conveyShadow_71
+  - first:
+      213: -2640547249187491565
+    second: conveyShadow_72
+  - first:
+      213: -873488841103452652
+    second: conveyShadow_73
+  - first:
+      213: 3436534734512055643
+    second: conveyShadow_74
+  - first:
+      213: -8062868025349352040
+    second: conveyShadow_75
+  - first:
+      213: -5276617614701790203
+    second: conveyShadow_76
+  - first:
+      213: 1976695275284394758
+    second: conveyShadow_77
+  - first:
+      213: -4174682064707423833
+    second: conveyShadow_78
+  - first:
+      213: 16146248223244857
+    second: conveyShadow_79
+  - first:
+      213: 1044684122405453223
+    second: conveyShadow_80
+  - first:
+      213: 3720183295338465075
+    second: conveyShadow_81
+  - first:
+      213: 579488084200625033
+    second: conveyShadow_82
+  - first:
+      213: 6724723154172084382
+    second: conveyShadow_83
+  - first:
+      213: -8469254858454364768
+    second: conveyShadow_84
+  - first:
+      213: 1553579227182644205
+    second: conveyShadow_85
+  - first:
+      213: -8315003918570866201
+    second: conveyShadow_86
+  - first:
+      213: 7722012590680602102
+    second: conveyShadow_87
+  - first:
+      213: 1677036973553080249
+    second: conveyShadow_88
+  - first:
+      213: -2114057370232045840
+    second: conveyShadow_89
+  - first:
+      213: -42464400153819877
+    second: conveyShadow_90
+  - first:
+      213: 190667517872651453
+    second: conveyShadow_91
+  - first:
+      213: 2114674567875187628
+    second: conveyShadow_92
+  - first:
+      213: -2509582516605188541
+    second: conveyShadow_93
+  - first:
+      213: 2732954271637862389
+    second: conveyShadow_94
+  - first:
+      213: -6912907465248624264
+    second: conveyShadow_95
+  - first:
+      213: 1250408876452493708
+    second: conveyShadow_96
+  - first:
+      213: 778623029046969931
+    second: conveyShadow_97
+  - first:
+      213: 4249888713469671126
+    second: conveyShadow_98
+  - first:
+      213: 947476877946358342
+    second: conveyShadow_99
+  - first:
+      213: 3377458629372434942
+    second: conveyShadow_100
+  - first:
+      213: 2967425910232562895
+    second: conveyShadow_101
+  - first:
+      213: 5362759641208274717
+    second: conveyShadow_102
+  - first:
+      213: 3361128106122204563
+    second: conveyShadow_103
+  - first:
+      213: 3043858256067009561
+    second: conveyShadow_104
+  - first:
+      213: -8547100855012196161
+    second: conveyShadow_105
+  - first:
+      213: -109035433830363916
+    second: conveyShadow_106
+  - first:
+      213: -6945955798431582298
+    second: conveyShadow_107
+  - first:
+      213: -791316410739875017
+    second: conveyShadow_108
+  - first:
+      213: 5579697692239131533
+    second: conveyShadow_109
+  - first:
+      213: 5663012149586088275
+    second: conveyShadow_110
+  - first:
+      213: 2978218228826841102
+    second: conveyShadow_111
+  - first:
+      213: 3815544395620753371
+    second: conveyShadow_112
+  - first:
+      213: 2691687089727394015
+    second: conveyShadow_113
+  - first:
+      213: -539614936841960200
+    second: conveyShadow_114
+  - first:
+      213: 4279892577262048640
+    second: conveyShadow_115
+  - first:
+      213: 8521886176848534568
+    second: conveyShadow_116
+  - first:
+      213: 5862003795926666250
+    second: conveyShadow_117
+  - first:
+      213: 932972975805033894
+    second: conveyShadow_118
+  - first:
+      213: -5461906396881102803
+    second: conveyShadow_119
+  - first:
+      213: 4964561192221680579
+    second: conveyShadow_120
+  - first:
+      213: 2776450804562539927
+    second: conveyShadow_121
+  - first:
+      213: -6975830046815119424
+    second: conveyShadow_122
+  - first:
+      213: -4869345311425991768
+    second: conveyShadow_123
+  - first:
+      213: -1746771879240615438
+    second: conveyShadow_124
+  - first:
+      213: -1055782973111662205
+    second: conveyShadow_125
+  - first:
+      213: -1707933644649249132
+    second: conveyShadow_126
+  - first:
+      213: 7864396980617058615
+    second: conveyShadow_127
+  - first:
+      213: -2830849719894832390
+    second: conveyShadow_128
+  - first:
+      213: -9213110365470496135
+    second: conveyShadow_129
+  - first:
+      213: 813168249959859659
+    second: conveyShadow_130
+  - first:
+      213: -2550344363869122608
+    second: conveyShadow_131
+  - first:
+      213: 4554374280731568138
+    second: conveyShadow_132
+  - first:
+      213: -655828667237477964
+    second: conveyShadow_133
+  - first:
+      213: 3019943879238606260
+    second: conveyShadow_134
+  - first:
+      213: -226780800181713045
+    second: conveyShadow_135
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: conveyShadow_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 6095
+        width: 316
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd08e663a21aae8c0800000000000000
+      internalID: -3969182918899760933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_1
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 6095
+        width: 62
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c4387fed5d9e36c0800000000000000
+      internalID: -4161715978868607807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_2
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 6095
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90e465b2c81654a80800000000000000
+      internalID: -8483267068432069111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_3
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 6095
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67f58679063f01f60800000000000000
+      internalID: 8003164134019981174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_4
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 6095
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3060aa6fb28533400800000000000000
+      internalID: 302682545809131011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_5
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 6095
+        width: 62
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f06d4c4a3737a3950800000000000000
+      internalID: 6429578358547600911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_6
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 6095
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfe4dcae6ba4be240800000000000000
+      internalID: 4822029975514074876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_7
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 6095
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77a84e248784b0cc0800000000000000
+      internalID: -3743818983872886153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_8
+      rect:
+        serializedVersion: 2
+        x: 2198
+        y: 6095
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a71568b159a843f0800000000000000
+      internalID: -916296355718817880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_9
+      rect:
+        serializedVersion: 2
+        x: 2281
+        y: 6095
+        width: 62
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 042fc0aba543772b0800000000000000
+      internalID: -5586939248456699328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_10
+      rect:
+        serializedVersion: 2
+        x: 2350
+        y: 6095
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7bd7db299b2dab00800000000000000
+      internalID: 841376642253708157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_11
+      rect:
+        serializedVersion: 2
+        x: 2433
+        y: 6095
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd187b8c0056a3a10800000000000000
+      internalID: 1889934047677219291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_12
+      rect:
+        serializedVersion: 2
+        x: 3278
+        y: 6095
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba3a265e135a79d60800000000000000
+      internalID: 7896962105337881515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_13
+      rect:
+        serializedVersion: 2
+        x: 3361
+        y: 6095
+        width: 62
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24abfdc5dfd22e9a0800000000000000
+      internalID: -6205346770354980286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_14
+      rect:
+        serializedVersion: 2
+        x: 3430
+        y: 6095
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 854ca83704a8ae420800000000000000
+      internalID: 2660090539336713304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_15
+      rect:
+        serializedVersion: 2
+        x: 3513
+        y: 6095
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c45594aa89772400800000000000000
+      internalID: 299341536617125057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_16
+      rect:
+        serializedVersion: 2
+        x: 4358
+        y: 6095
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2863069abc427a4a0800000000000000
+      internalID: -6582251873240074622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_17
+      rect:
+        serializedVersion: 2
+        x: 4441
+        y: 6095
+        width: 62
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed3578378b73a5c50800000000000000
+      internalID: 6654692664745087966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_18
+      rect:
+        serializedVersion: 2
+        x: 4510
+        y: 6095
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e965a0d8d04be5a0800000000000000
+      internalID: -6491023137966822937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_19
+      rect:
+        serializedVersion: 2
+        x: 4593
+        y: 6095
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9ce5e327497ee870800000000000000
+      internalID: 8714035675460398234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_20
+      rect:
+        serializedVersion: 2
+        x: 5438
+        y: 6095
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 498e5e55719ca67a0800000000000000
+      internalID: -6383068419781695340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_21
+      rect:
+        serializedVersion: 2
+        x: 5521
+        y: 6095
+        width: 62
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ec102966806fed10800000000000000
+      internalID: 2157048876939353314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_22
+      rect:
+        serializedVersion: 2
+        x: 5590
+        y: 6095
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e484eab9f16e4e10800000000000000
+      internalID: 2183790594531558624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_23
+      rect:
+        serializedVersion: 2
+        x: 5673
+        y: 6095
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b20603975dfe12800800000000000000
+      internalID: 586013126675161131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_24
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 5015
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5426e1bc2ce7f0530800000000000000
+      internalID: 3823413983757361733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_25
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 5015
+        width: 62
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3e9f2de621747740800000000000000
+      internalID: 5148864685993336383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_26
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 5015
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a67dcda106bd234c0800000000000000
+      internalID: -4309140687626119318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_27
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 5015
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6e79347a2ce89a50800000000000000
+      internalID: 6528227326956240490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_28
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 5015
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af54b56fceceacbc0800000000000000
+      internalID: -3761934036225014278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_29
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 5015
+        width: 62
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d36f632fa080cab00800000000000000
+      internalID: 841056073517823549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_30
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 5015
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ce211789ce32480800000000000000
+      internalID: -8925029897041941371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_31
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 5015
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8011f24533c1ac420800000000000000
+      internalID: 2650962337442238728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_32
+      rect:
+        serializedVersion: 2
+        x: 2198
+        y: 5015
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9980a046077cd0f0800000000000000
+      internalID: -1090866140992730723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_33
+      rect:
+        serializedVersion: 2
+        x: 2281
+        y: 5015
+        width: 62
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1982ac8fb2b476c70800000000000000
+      internalID: 8964216235533936785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_34
+      rect:
+        serializedVersion: 2
+        x: 2350
+        y: 5015
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 396ec1a90998f5fd0800000000000000
+      internalID: -2351009226310228333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_35
+      rect:
+        serializedVersion: 2
+        x: 2433
+        y: 5015
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 202636b9597c829e0800000000000000
+      internalID: -1645846218432880126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_36
+      rect:
+        serializedVersion: 2
+        x: 3278
+        y: 5015
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6deac0086382c6aa0800000000000000
+      internalID: -6166509575235391786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_37
+      rect:
+        serializedVersion: 2
+        x: 3361
+        y: 5015
+        width: 62
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0d23128296402090800000000000000
+      internalID: -8061365737931723510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_38
+      rect:
+        serializedVersion: 2
+        x: 3430
+        y: 5015
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8ee29a6f6636ac10800000000000000
+      internalID: 2064397331353235087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_39
+      rect:
+        serializedVersion: 2
+        x: 3513
+        y: 5015
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54553a0d5611520b0800000000000000
+      internalID: -5754173819906206395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_40
+      rect:
+        serializedVersion: 2
+        x: 4358
+        y: 5015
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e731fc0b5dcd6f7a0800000000000000
+      internalID: -6343640214752259202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_41
+      rect:
+        serializedVersion: 2
+        x: 4441
+        y: 5015
+        width: 62
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff22c9ec09f760e00800000000000000
+      internalID: 1010635426309612287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_42
+      rect:
+        serializedVersion: 2
+        x: 4510
+        y: 5015
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 737f9d6e62362dd40800000000000000
+      internalID: 5607653504762640183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_43
+      rect:
+        serializedVersion: 2
+        x: 4593
+        y: 5015
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0d5ace3eb22f2da0800000000000000
+      internalID: -5967512780750037749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_44
+      rect:
+        serializedVersion: 2
+        x: 5438
+        y: 5015
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c3aede5a0d64dc10800000000000000
+      internalID: 2077405219433391042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_45
+      rect:
+        serializedVersion: 2
+        x: 5521
+        y: 5015
+        width: 62
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5df3b14057305d80800000000000000
+      internalID: -8264044498385633956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_46
+      rect:
+        serializedVersion: 2
+        x: 5590
+        y: 5015
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a7a6981ef5631cd0800000000000000
+      internalID: -2588613218799278171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_47
+      rect:
+        serializedVersion: 2
+        x: 5673
+        y: 5015
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb6234035720c060800000000000000
+      internalID: 6971615460675709930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_48
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 3935
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fab5460b1cc736f90800000000000000
+      internalID: -6961583427654755409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_49
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 3935
+        width: 62
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b14b18e0f2fe1240800000000000000
+      internalID: 4764512572304736690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_50
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 3935
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d6c2e03e55565030800000000000000
+      internalID: 3483065224853112533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_51
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 3935
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e174cad47f559f80800000000000000
+      internalID: -8100463399264816668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_52
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 3935
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40cf6d13e19784690800000000000000
+      internalID: -7617705599105041404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_53
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 3935
+        width: 62
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b68f5cb4d4d303f0800000000000000
+      internalID: -935670287404398922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_54
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 3935
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 181dafca2d90a86b0800000000000000
+      internalID: -5293407611570695807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_55
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 3935
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a1568a4304cb8f50800000000000000
+      internalID: 6884811973780197800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_56
+      rect:
+        serializedVersion: 2
+        x: 2198
+        y: 3935
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9997ddd5a6412e690800000000000000
+      internalID: -7574469176209868391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_57
+      rect:
+        serializedVersion: 2
+        x: 2281
+        y: 3935
+        width: 62
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f700fd0afcc61b660800000000000000
+      internalID: 7399815301759434879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_58
+      rect:
+        serializedVersion: 2
+        x: 2350
+        y: 3935
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ad79d81d1fdada30800000000000000
+      internalID: 4240947315186695586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_59
+      rect:
+        serializedVersion: 2
+        x: 2433
+        y: 3935
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7d4cfa135c10b230800000000000000
+      internalID: 3652450441058078077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_60
+      rect:
+        serializedVersion: 2
+        x: 3278
+        y: 3935
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 186b86ef0235ff420800000000000000
+      internalID: 2665940905598957185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_61
+      rect:
+        serializedVersion: 2
+        x: 3361
+        y: 3935
+        width: 62
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c46388e75efc9c6e0800000000000000
+      internalID: -1816692390089968052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_62
+      rect:
+        serializedVersion: 2
+        x: 3430
+        y: 3935
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc55a5385049a4750800000000000000
+      internalID: 6290002580975801807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_63
+      rect:
+        serializedVersion: 2
+        x: 3513
+        y: 3935
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d315ef961bc2282b0800000000000000
+      internalID: -5583851447486885571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_64
+      rect:
+        serializedVersion: 2
+        x: 4358
+        y: 3935
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a536b4638e9f99570800000000000000
+      internalID: 8474078949612938074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_65
+      rect:
+        serializedVersion: 2
+        x: 4441
+        y: 3935
+        width: 62
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f440f55dc6a9e40800000000000000
+      internalID: 5663959145049771780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_66
+      rect:
+        serializedVersion: 2
+        x: 4510
+        y: 3935
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31d3e0facc5878ed0800000000000000
+      internalID: -2411811961276842733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_67
+      rect:
+        serializedVersion: 2
+        x: 4593
+        y: 3935
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac65914d0aedcdb10800000000000000
+      internalID: 2007724316234962634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_68
+      rect:
+        serializedVersion: 2
+        x: 5438
+        y: 3935
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 144ff7e58c97f6ea0800000000000000
+      internalID: -5877345087209343935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_69
+      rect:
+        serializedVersion: 2
+        x: 5521
+        y: 3935
+        width: 62
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08c0f59e94a38e600800000000000000
+      internalID: 497711847946783872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_70
+      rect:
+        serializedVersion: 2
+        x: 5590
+        y: 3935
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fc33c88c276cdf80800000000000000
+      internalID: -8080470190438793999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_71
+      rect:
+        serializedVersion: 2
+        x: 5673
+        y: 3935
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb92eb64b2475e3c0800000000000000
+      internalID: -4330927737427580482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_72
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 2855
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3117b8f5444ea5bd0800000000000000
+      internalID: -2640547249187491565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_73
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 2855
+        width: 62
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 416d2c6e68eb0e3f0800000000000000
+      internalID: -873488841103452652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_74
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 2855
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b55e1ec222601bf20800000000000000
+      internalID: 3436534734512055643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_75
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 2855
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8955236ff30fa1090800000000000000
+      internalID: -8062868025349352040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_76
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 2855
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50c71247c30b5c6b0800000000000000
+      internalID: -5276617614701790203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_77
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 2855
+        width: 62
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 603f48041e1ae6b10800000000000000
+      internalID: 1976695275284394758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_78
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 2855
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a17be2d7cc8016c0800000000000000
+      internalID: -4174682064707423833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_79
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 2855
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9324dcd5dec593000800000000000000
+      internalID: 16146248223244857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_80
+      rect:
+        serializedVersion: 2
+        x: 2198
+        y: 2855
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7adb772aca67f7e00800000000000000
+      internalID: 1044684122405453223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_81
+      rect:
+        serializedVersion: 2
+        x: 2281
+        y: 2855
+        width: 62
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 337cdf92ffeb0a330800000000000000
+      internalID: 3720183295338465075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_82
+      rect:
+        serializedVersion: 2
+        x: 2350
+        y: 2855
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9839952a751ca0800800000000000000
+      internalID: 579488084200625033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_83
+      rect:
+        serializedVersion: 2
+        x: 2433
+        y: 2855
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9085416414035d50800000000000000
+      internalID: 6724723154172084382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_84
+      rect:
+        serializedVersion: 2
+        x: 3278
+        y: 2855
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ad83990499277a80800000000000000
+      internalID: -8469254858454364768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_85
+      rect:
+        serializedVersion: 2
+        x: 3361
+        y: 2855
+        width: 62
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: debb5ae631c6f8510800000000000000
+      internalID: 1553579227182644205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_86
+      rect:
+        serializedVersion: 2
+        x: 3430
+        y: 2855
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e93a97adfb2b9c80800000000000000
+      internalID: -8315003918570866201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_87
+      rect:
+        serializedVersion: 2
+        x: 3513
+        y: 2855
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f57c9ac9891a2b60800000000000000
+      internalID: 7722012590680602102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_88
+      rect:
+        serializedVersion: 2
+        x: 4358
+        y: 2855
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b7d3dbfd38064710800000000000000
+      internalID: 1677036973553080249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_89
+      rect:
+        serializedVersion: 2
+        x: 4441
+        y: 2855
+        width: 62
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0feb584c50c59a2e0800000000000000
+      internalID: -2114057370232045840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_90
+      rect:
+        serializedVersion: 2
+        x: 4510
+        y: 2855
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b154b316ad2296ff0800000000000000
+      internalID: -42464400153819877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_91
+      rect:
+        serializedVersion: 2
+        x: 4593
+        y: 2855
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbc3109e81365a200800000000000000
+      internalID: 190667517872651453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_92
+      rect:
+        serializedVersion: 2
+        x: 5438
+        y: 2855
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca3d0c1c055d85d10800000000000000
+      internalID: 2114674567875187628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_93
+      rect:
+        serializedVersion: 2
+        x: 5521
+        y: 2855
+        width: 62
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 346873b5ffb2c2dd0800000000000000
+      internalID: -2509582516605188541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_94
+      rect:
+        serializedVersion: 2
+        x: 5590
+        y: 2855
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f77c542e676de520800000000000000
+      internalID: 2732954271637862389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_95
+      rect:
+        serializedVersion: 2
+        x: 5673
+        y: 2855
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 871b5b8594b6010a0800000000000000
+      internalID: -6912907465248624264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_96
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1775
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8932f88f385a5110800000000000000
+      internalID: 1250408876452493708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_97
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 1775
+        width: 62
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b46884405893eca00800000000000000
+      internalID: 778623029046969931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_98
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 1775
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d63d4d9443aafa30800000000000000
+      internalID: 4249888713469671126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_99
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 1775
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64a83e6533d162d00800000000000000
+      internalID: 947476877946358342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_100
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 1775
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef952579ab42fde20800000000000000
+      internalID: 3377458629372434942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_101
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 1775
+        width: 62
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fccb3bca42a6e2920800000000000000
+      internalID: 2967425910232562895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_102
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 1775
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1f35060b795c6a40800000000000000
+      internalID: 5362759641208274717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_103
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 1775
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 395def9543025ae20800000000000000
+      internalID: 3361128106122204563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_104
+      rect:
+        serializedVersion: 2
+        x: 2198
+        y: 1775
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91c9383f4f4fd3a20800000000000000
+      internalID: 3043858256067009561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_105
+      rect:
+        serializedVersion: 2
+        x: 2281
+        y: 1775
+        width: 62
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb08f8d8e09926980800000000000000
+      internalID: -8547100855012196161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_106
+      rect:
+        serializedVersion: 2
+        x: 2350
+        y: 1775
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fc4c92c9d0ac7ef0800000000000000
+      internalID: -109035433830363916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_107
+      rect:
+        serializedVersion: 2
+        x: 2433
+        y: 1775
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a7bbe8a0020b9f90800000000000000
+      internalID: -6945955798431582298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_108
+      rect:
+        serializedVersion: 2
+        x: 3278
+        y: 1775
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 733a9e0caeda405f0800000000000000
+      internalID: -791316410739875017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_109
+      rect:
+        serializedVersion: 2
+        x: 3361
+        y: 1775
+        width: 62
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d83faf31d711f6d40800000000000000
+      internalID: 5579697692239131533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_110
+      rect:
+        serializedVersion: 2
+        x: 3430
+        y: 1775
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 351dccecb8f079e40800000000000000
+      internalID: 5663012149586088275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_111
+      rect:
+        serializedVersion: 2
+        x: 3513
+        y: 1775
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0021d823b1c45920800000000000000
+      internalID: 2978218228826841102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_112
+      rect:
+        serializedVersion: 2
+        x: 4358
+        y: 1775
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdf15b5896983f430800000000000000
+      internalID: 3815544395620753371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_113
+      rect:
+        serializedVersion: 2
+        x: 4441
+        y: 1775
+        width: 62
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd0d4bd952bca5520800000000000000
+      internalID: 2691687089727394015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_114
+      rect:
+        serializedVersion: 2
+        x: 4510
+        y: 1775
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f44a0ee217e288f0800000000000000
+      internalID: -539614936841960200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_115
+      rect:
+        serializedVersion: 2
+        x: 4593
+        y: 1775
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08519888f9b356b30800000000000000
+      internalID: 4279892577262048640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_116
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 695
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82c5e53b352d34670800000000000000
+      internalID: 8521886176848534568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_117
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 695
+        width: 62
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0c4338e4650a5150800000000000000
+      internalID: 5862003795926666250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_118
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 695
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ade5e77af592fc00800000000000000
+      internalID: 932972975805033894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_119
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 695
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d28d77902196334b0800000000000000
+      internalID: -5461906396881102803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_120
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 695
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c32018d91aa5e440800000000000000
+      internalID: 4964561192221680579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_121
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 695
+        width: 62
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7953c46eb4fe78620800000000000000
+      internalID: 2776450804562539927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_122
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 695
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c7961e288fd03f90800000000000000
+      internalID: -6975830046815119424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_123
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 695
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ab6db7fc3c9c6cb0800000000000000
+      internalID: -4869345311425991768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_124
+      rect:
+        serializedVersion: 2
+        x: 2198
+        y: 695
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f9b83a0b3832c7e0800000000000000
+      internalID: -1746771879240615438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_125
+      rect:
+        serializedVersion: 2
+        x: 2281
+        y: 695
+        width: 62
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38906cfcafa1951f0800000000000000
+      internalID: -1055782973111662205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_126
+      rect:
+        serializedVersion: 2
+        x: 2350
+        y: 695
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4964eb236633c48e0800000000000000
+      internalID: -1707933644649249132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_127
+      rect:
+        serializedVersion: 2
+        x: 2433
+        y: 695
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7399552f263f32d60800000000000000
+      internalID: 7864396980617058615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_128
+      rect:
+        serializedVersion: 2
+        x: 3278
+        y: 695
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afa8721ad2dc6b8d0800000000000000
+      internalID: -2830849719894832390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_129
+      rect:
+        serializedVersion: 2
+        x: 3361
+        y: 695
+        width: 62
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97a69ad8fe4742080800000000000000
+      internalID: -9213110365470496135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_130
+      rect:
+        serializedVersion: 2
+        x: 3430
+        y: 695
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc5cb790734f84b00800000000000000
+      internalID: 813168249959859659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_131
+      rect:
+        serializedVersion: 2
+        x: 3513
+        y: 695
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0df49a8305b5b9cd0800000000000000
+      internalID: -2550344363869122608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_132
+      rect:
+        serializedVersion: 2
+        x: 4358
+        y: 695
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a082e293743643f30800000000000000
+      internalID: 4554374280731568138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_133
+      rect:
+        serializedVersion: 2
+        x: 4441
+        y: 695
+        width: 62
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b1dac74d4706e6f0800000000000000
+      internalID: -655828667237477964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_134
+      rect:
+        serializedVersion: 2
+        x: 4510
+        y: 695
+        width: 76
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bdd1a335fef8e920800000000000000
+      internalID: 3019943879238606260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conveyShadow_135
+      rect:
+        serializedVersion: 2
+        x: 4593
+        y: 695
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b674a4350105adcf0800000000000000
+      internalID: -226780800181713045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 59eb646b3c2853042bca1e00c3fa59b3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      conveyShadow_0: -3969182918899760933
+      conveyShadow_1: -4161715978868607807
+      conveyShadow_10: 841376642253708157
+      conveyShadow_100: 3377458629372434942
+      conveyShadow_101: 2967425910232562895
+      conveyShadow_102: 5362759641208274717
+      conveyShadow_103: 3361128106122204563
+      conveyShadow_104: 3043858256067009561
+      conveyShadow_105: -8547100855012196161
+      conveyShadow_106: -109035433830363916
+      conveyShadow_107: -6945955798431582298
+      conveyShadow_108: -791316410739875017
+      conveyShadow_109: 5579697692239131533
+      conveyShadow_11: 1889934047677219291
+      conveyShadow_110: 5663012149586088275
+      conveyShadow_111: 2978218228826841102
+      conveyShadow_112: 3815544395620753371
+      conveyShadow_113: 2691687089727394015
+      conveyShadow_114: -539614936841960200
+      conveyShadow_115: 4279892577262048640
+      conveyShadow_116: 8521886176848534568
+      conveyShadow_117: 5862003795926666250
+      conveyShadow_118: 932972975805033894
+      conveyShadow_119: -5461906396881102803
+      conveyShadow_12: 7896962105337881515
+      conveyShadow_120: 4964561192221680579
+      conveyShadow_121: 2776450804562539927
+      conveyShadow_122: -6975830046815119424
+      conveyShadow_123: -4869345311425991768
+      conveyShadow_124: -1746771879240615438
+      conveyShadow_125: -1055782973111662205
+      conveyShadow_126: -1707933644649249132
+      conveyShadow_127: 7864396980617058615
+      conveyShadow_128: -2830849719894832390
+      conveyShadow_129: -9213110365470496135
+      conveyShadow_13: -6205346770354980286
+      conveyShadow_130: 813168249959859659
+      conveyShadow_131: -2550344363869122608
+      conveyShadow_132: 4554374280731568138
+      conveyShadow_133: -655828667237477964
+      conveyShadow_134: 3019943879238606260
+      conveyShadow_135: -226780800181713045
+      conveyShadow_14: 2660090539336713304
+      conveyShadow_15: 299341536617125057
+      conveyShadow_16: -6582251873240074622
+      conveyShadow_17: 6654692664745087966
+      conveyShadow_18: -6491023137966822937
+      conveyShadow_19: 8714035675460398234
+      conveyShadow_2: -8483267068432069111
+      conveyShadow_20: -6383068419781695340
+      conveyShadow_21: 2157048876939353314
+      conveyShadow_22: 2183790594531558624
+      conveyShadow_23: 586013126675161131
+      conveyShadow_24: 3823413983757361733
+      conveyShadow_25: 5148864685993336383
+      conveyShadow_26: -4309140687626119318
+      conveyShadow_27: 6528227326956240490
+      conveyShadow_28: -3761934036225014278
+      conveyShadow_29: 841056073517823549
+      conveyShadow_3: 8003164134019981174
+      conveyShadow_30: -8925029897041941371
+      conveyShadow_31: 2650962337442238728
+      conveyShadow_32: -1090866140992730723
+      conveyShadow_33: 8964216235533936785
+      conveyShadow_34: -2351009226310228333
+      conveyShadow_35: -1645846218432880126
+      conveyShadow_36: -6166509575235391786
+      conveyShadow_37: -8061365737931723510
+      conveyShadow_38: 2064397331353235087
+      conveyShadow_39: -5754173819906206395
+      conveyShadow_4: 302682545809131011
+      conveyShadow_40: -6343640214752259202
+      conveyShadow_41: 1010635426309612287
+      conveyShadow_42: 5607653504762640183
+      conveyShadow_43: -5967512780750037749
+      conveyShadow_44: 2077405219433391042
+      conveyShadow_45: -8264044498385633956
+      conveyShadow_46: -2588613218799278171
+      conveyShadow_47: 6971615460675709930
+      conveyShadow_48: -6961583427654755409
+      conveyShadow_49: 4764512572304736690
+      conveyShadow_5: 6429578358547600911
+      conveyShadow_50: 3483065224853112533
+      conveyShadow_51: -8100463399264816668
+      conveyShadow_52: -7617705599105041404
+      conveyShadow_53: -935670287404398922
+      conveyShadow_54: -5293407611570695807
+      conveyShadow_55: 6884811973780197800
+      conveyShadow_56: -7574469176209868391
+      conveyShadow_57: 7399815301759434879
+      conveyShadow_58: 4240947315186695586
+      conveyShadow_59: 3652450441058078077
+      conveyShadow_6: 4822029975514074876
+      conveyShadow_60: 2665940905598957185
+      conveyShadow_61: -1816692390089968052
+      conveyShadow_62: 6290002580975801807
+      conveyShadow_63: -5583851447486885571
+      conveyShadow_64: 8474078949612938074
+      conveyShadow_65: 5663959145049771780
+      conveyShadow_66: -2411811961276842733
+      conveyShadow_67: 2007724316234962634
+      conveyShadow_68: -5877345087209343935
+      conveyShadow_69: 497711847946783872
+      conveyShadow_7: -3743818983872886153
+      conveyShadow_70: -8080470190438793999
+      conveyShadow_71: -4330927737427580482
+      conveyShadow_72: -2640547249187491565
+      conveyShadow_73: -873488841103452652
+      conveyShadow_74: 3436534734512055643
+      conveyShadow_75: -8062868025349352040
+      conveyShadow_76: -5276617614701790203
+      conveyShadow_77: 1976695275284394758
+      conveyShadow_78: -4174682064707423833
+      conveyShadow_79: 16146248223244857
+      conveyShadow_8: -916296355718817880
+      conveyShadow_80: 1044684122405453223
+      conveyShadow_81: 3720183295338465075
+      conveyShadow_82: 579488084200625033
+      conveyShadow_83: 6724723154172084382
+      conveyShadow_84: -8469254858454364768
+      conveyShadow_85: 1553579227182644205
+      conveyShadow_86: -8315003918570866201
+      conveyShadow_87: 7722012590680602102
+      conveyShadow_88: 1677036973553080249
+      conveyShadow_89: -2114057370232045840
+      conveyShadow_9: -5586939248456699328
+      conveyShadow_90: -42464400153819877
+      conveyShadow_91: 190667517872651453
+      conveyShadow_92: 2114674567875187628
+      conveyShadow_93: -2509582516605188541
+      conveyShadow_94: 2732954271637862389
+      conveyShadow_95: -6912907465248624264
+      conveyShadow_96: 1250408876452493708
+      conveyShadow_97: 778623029046969931
+      conveyShadow_98: 4249888713469671126
+      conveyShadow_99: 947476877946358342
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
