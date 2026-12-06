@@ -194,9 +194,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ca73bf5cf7ea2d34585beb010a8d3d83, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ItemInteractable
-  category: 2
+  wasteCategory: 3
+  interactionType: 1
   scoreValue: 100
   holdDurationRequired: 0.35
   trashBinLayer:
     serializedVersion: 2
     m_Bits: 8
+  dropDetectRadius: 0.4

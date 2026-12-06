@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed1d04807694d3043ad30928aeccbff1, type: 3}
+  m_Name: DifficultyPreset
+  m_EditorClassIdentifier: Assembly-CSharp::DifficultyPreset
+  difficultyName: Easy
+  roundDuration: 120
+  targetEnergy: 100
+  maxHealth: 3
+  baseBeltSpeed: 2
+  maxBeltSpeed: 2.7
+  minSpawnDelay: 1.8
+  maxSpawnDelay: 2.8
+  contaminantChance: 0.3
+  organicPrefabs: []
+  contaminantPrefabs: []
+  stageBackgroundSprite: {fileID: 0}
+  stageBgm: {fileID: 0}
+  enableAnorganikBin: 1
+  enableResiduBin: 0
+  enableB3Bin: 0

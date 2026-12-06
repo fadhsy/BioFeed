@@ -41,6 +41,7 @@ public class SpawnerManager : MonoBehaviour
     private float minSpawnY;
     private float maxSpawnY;
     private bool hasConveyorBounds = false;
+    private bool hasActivePreset = false;
 
     private void Awake()
     {
@@ -56,9 +57,43 @@ public class SpawnerManager : MonoBehaviour
         SetNextRandomDelay();
     }
 
+    // Dipanggil oleh CoreGameManager saat memuat DifficultyPreset stage
+    public void ApplyDifficulty(DifficultyPreset preset)
+    {
+        if (preset == null) return;
+
+        hasActivePreset = true;
+
+        if (preset.organicPrefabs != null && preset.organicPrefabs.Length > 0)
+        {
+            organicPrefabs = preset.organicPrefabs;
+        }
+
+        if (preset.contaminantPrefabs != null && preset.contaminantPrefabs.Length > 0)
+        {
+            contaminantPrefabs = preset.contaminantPrefabs;
+        }
+
+        startMinDelay = preset.minSpawnDelay;
+        startMaxDelay = preset.maxSpawnDelay;
+        endMinDelay = Mathf.Max(0.5f, preset.minSpawnDelay * 0.6f);
+        endMaxDelay = Mathf.Max(0.8f, preset.maxSpawnDelay * 0.6f);
+
+        initialConveyorSpeed = preset.baseBeltSpeed;
+        maxConveyorSpeed = preset.maxBeltSpeed;
+        timeToMaxDifficulty = Mathf.Max(1f, preset.roundDuration);
+        contaminantProbability = Mathf.Clamp01(preset.contaminantChance);
+
+        GlobalConveyorSpeed = initialConveyorSpeed;
+        elapsedGameTime = 0f;
+        timer = 0f;
+        SetNextRandomDelay();
+    }
+
     // Dipanggil oleh Overworld/SessionManager saat masuk ke stage tertentu
     public void SetupDifficulty(float startSpeed, float maxSpeed, float minDelayStart, float maxDelayStart, float contaminantChance)
     {
+        hasActivePreset = false;
         initialConveyorSpeed = startSpeed;
         maxConveyorSpeed = maxSpeed;
         startMinDelay = minDelayStart;
@@ -111,7 +146,9 @@ public class SpawnerManager : MonoBehaviour
         elapsedGameTime += Time.deltaTime;
         float difficultyProgress = Mathf.Clamp01(elapsedGameTime / Mathf.Max(1f, timeToMaxDifficulty));
 
-        GlobalConveyorSpeed = Mathf.Lerp(initialConveyorSpeed, maxConveyorSpeed, difficultyProgress);
+        GlobalConveyorSpeed = (hasActivePreset && CoreGameManager.Instance != null)
+            ? CoreGameManager.Instance.CurrentBeltSpeed
+            : Mathf.Lerp(initialConveyorSpeed, maxConveyorSpeed, difficultyProgress);
 
         timer += Time.deltaTime;
         if (timer >= nextSpawnDelay)

@@ -12,16 +12,32 @@ public class PlayerMovement25D : MonoBehaviour
     [Header("Referensi Visual & Animasi")]
     [SerializeField] private SpriteRenderer spriteRenderer;
     [SerializeField] private Animator animator;
+    [SerializeField] private float diagonalIdleGrace = 0.09f;
+
+    private static readonly int DirXHash = Animator.StringToHash("DirX");
+    private static readonly int DirYHash = Animator.StringToHash("DirY");
+    private static readonly int SpeedHash = Animator.StringToHash("Speed");
 
     private Rigidbody rb;
     private Transform camTransform;
     private Vector2 moveInput;
     private Vector2 virtualJoystickInput;
-    private bool isFacingBack = false;
+    private Vector2 lastFacingDirection = new Vector2(0f, -1f);
+    private Vector2 lastDiagonalDirection;
+    private float lastDiagonalTime = -10f;
+    private bool wasMoving = false;
 
     private void Awake()
     {
         rb = GetComponent<Rigidbody>();
+        if (spriteRenderer == null)
+        {
+            spriteRenderer = GetComponentInChildren<SpriteRenderer>();
+        }
+        if (animator == null)
+        {
+            animator = GetComponentInChildren<Animator>();
+        }
         if (Camera.main != null)
         {
             camTransform = Camera.main.transform;
@@ -91,23 +107,55 @@ public class PlayerMovement25D : MonoBehaviour
 
     private void UpdateVisualDirection()
     {
-        // Tentukan hadap depan-serong atau belakang-serong (untuk 2 set animasi)
-        if (moveInput.y > 0.1f) isFacingBack = true;
-        else if (moveInput.y < -0.1f) isFacingBack = false;
+        bool isMoving = moveInput.sqrMagnitude > 0.01f;
 
-        // Balik sprite secara horizontal (flipX) saat bergerak ke kiri/kanan layar
-        if (spriteRenderer != null)
+        if (isMoving)
         {
-            if (moveInput.x < -0.05f) spriteRenderer.flipX = true;
-            else if (moveInput.x > 0.05f) spriteRenderer.flipX = false;
+            Vector2 snappedDir = SnapTo8Directions(moveInput);
+            if (Mathf.Abs(snappedDir.x) > 0.1f && Mathf.Abs(snappedDir.y) > 0.1f)
+            {
+                lastDiagonalDirection = snappedDir;
+                lastDiagonalTime = Time.time;
+            }
+            lastFacingDirection = snappedDir;
+        }
+        else if (wasMoving && Time.time - lastDiagonalTime <= diagonalIdleGrace)
+        {
+            // Pertahankan arah diagonal bila kedua tombol serong dilepas berselisih beberapa frame
+            if (Vector2.Dot(lastFacingDirection, lastDiagonalDirection) > 0.5f)
+            {
+                lastFacingDirection = lastDiagonalDirection;
+            }
         }
 
-        // Kirim parameter ke Animator jika komponen Animator sudah terpasang
+        wasMoving = isMoving;
+
+        // Kirim arah 8-penjuru & kecepatan ke Animator (Blend Tree mengurus sprite & flipX tiap arah)
         if (animator != null)
         {
-            animator.SetFloat("Speed", moveInput.magnitude);
-            animator.SetBool("IsBack", isFacingBack);
+            animator.SetFloat(DirXHash, lastFacingDirection.x);
+            animator.SetFloat(DirYHash, lastFacingDirection.y);
+            animator.SetFloat(SpeedHash, moveInput.magnitude);
         }
+        else if (spriteRenderer != null)
+        {
+            if (lastFacingDirection.x < -0.05f) spriteRenderer.flipX = true;
+            else if (lastFacingDirection.x > 0.05f) spriteRenderer.flipX = false;
+        }
+    }
+
+    private static Vector2 SnapTo8Directions(Vector2 input)
+    {
+        float angle = Mathf.Atan2(input.y, input.x);
+        float octant = Mathf.Round(angle / (Mathf.PI * 0.25f));
+        float snappedAngle = octant * (Mathf.PI * 0.25f);
+
+        float x = Mathf.Cos(snappedAngle);
+        float y = Mathf.Sin(snappedAngle);
+        if (Mathf.Abs(x) < 0.01f) x = 0f;
+        if (Mathf.Abs(y) < 0.01f) y = 0f;
+
+        return new Vector2(x, y).normalized;
     }
 
     // Dipanggil oleh UI Virtual Joystick saat berjalan di smartphone Android

@@ -31,7 +31,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -5.05, y: -1.83, z: 0}
-  m_LocalScale: {x: 0.75, y: 0.75, z: 0.75}
+  m_LocalScale: {x: 0.5, y: 0.5, z: 0.5}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
@@ -194,14 +194,23 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ca73bf5cf7ea2d34585beb010a8d3d83, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ItemInteractable
-  category: 0
+  wasteCategory: 0
+  interactionType: 0
   scoreValue: 50
   holdDurationRequired: 0.35
   trashBinLayer:
     serializedVersion: 2
     m_Bits: 8
+  dropDetectRadius: 0.4
   itemHalfSize: 0.5
   minItemDistance: 1.15
+  splitPrefabA: {fileID: 0}
+  splitPrefabB: {fileID: 0}
+  swipeThresholdDistance: 60
+  splitHorizontalSpread: 0.6
+  maxGripDuration: 0.75
+  hazardDuration: 3.8
+  explosionDamage: 1
   interactClip: {fileID: 0}
   validDropClip: {fileID: 0}
   penaltyDropClip: {fileID: 0}

@@ -1,31 +1,55 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.EventSystems;
 
-public enum ItemCategory
+public enum InteractionType
 {
-    Organic,        // Sisa sayur, kulit buah, nasi, tulang ikan (penalti jika dibuang)
-    RubberBand,     // Karet gelang / tali rafia (langsung drag)
-    WetTissue,      // Tisu bekas / kertas minyak (2x tap lalu drag)
-    Skewer          // Tusuk sate / tusuk gigi (hold 0.35s lalu drag)
+    DirectDrag,      // Langsung tarik (Karet, botol, kaleng, sisa makanan)
+    DoubleTap,       // 2x tap lalu tarik (Tisu basah, kertas berminyak)
+    Hold,            // Tahan 0.35s lalu tarik (Tusuk sate, bohlam pecah)
+    SwipeSplit,      // Gesek untuk membelah jadi 2 prefab baru (Mixed Bundle)
+    SlipperyGrip,    // Licin: genggaman terlepas otomatis jika durasi habis
+    CountdownHazard  // Berbahaya: timer singkat di sabuk, meledak jika telat dibuang
 }
 
 [RequireComponent(typeof(ItemMovement))]
 public class ItemInteractable : MonoBehaviour, IPointerDownHandler, IDragHandler, IPointerUpHandler
 {
-    [Header("Konfigurasi Jenis Sampah")]
-    public ItemCategory category;
+    [Header("Konfigurasi Jenis & Interaksi Sampah")]
+    public WasteCategory wasteCategory = WasteCategory.Organik;
+    public InteractionType interactionType = InteractionType.DirectDrag;
     public int scoreValue = 100;
 
     [Header("Parameter Interaksi & Jarak Aman (Skala 1x1)")]
     [SerializeField] private float holdDurationRequired = 0.35f;
     [SerializeField] private LayerMask trashBinLayer;
+    [SerializeField] private float dropDetectRadius = 0.4f;
     [SerializeField] private float itemHalfSize = 0.5f;
     [SerializeField] private float minItemDistance = 1.15f;
 
+    [Header("Mekanik 1: Swipe / Belah (SwipeSplit)")]
+    [SerializeField] private GameObject splitPrefabA;
+    [SerializeField] private GameObject splitPrefabB;
+    [SerializeField] private float swipeThresholdDistance = 60f;
+    [SerializeField] private float splitHorizontalSpread = 0.6f;
+
+    [Header("Mekanik 2: Genggaman Terbatas (SlipperyGrip)")]
+    [SerializeField] private float maxGripDuration = 0.75f;
+
+    [Header("Mekanik 3: Target Prioritas (CountdownHazard)")]
+    [SerializeField] private float hazardDuration = 3.8f;
+    [SerializeField] private int explosionDamage = 1;
+
     [Header("Slot Efek Suara (SFX)")]
-    [SerializeField] private AudioClip interactClip;    // Suara saat tap tisu / pegang tusuk sate
-    [SerializeField] private AudioClip validDropClip;   // Suara saat kontaminan masuk tong sampah
-    [SerializeField] private AudioClip penaltyDropClip; // Suara saat organik terbuang (penalti)
+    [SerializeField] private AudioClip interactClip;    // Suara saat tap / hold / swipe / licin
+    [SerializeField] private AudioClip validDropClip;   // Suara saat kontaminan masuk tong sampah sesuai
+    [SerializeField] private AudioClip penaltyDropClip; // Suara saat salah tong / organik terbuang
+
+    [Header("Animasi Masuk Tong / Digester")]
+    [SerializeField] private float consumeShrinkDuration = 0.2f;
+    [SerializeField, Range(0f, 1f)] private float consumePullFactor = 0.85f;
+
+    public bool IsConsumed { get; private set; } = false;
 
     private ItemMovement itemMovement;
     private SpriteRenderer spriteRenderer;
@@ -37,8 +61,15 @@ public class ItemInteractable : MonoBehaviour, IPointerDownHandler, IDragHandler
     private bool isDragging = false;
     private bool isReadyToDrag = false;
 
+    private bool isSwiping = false;
+    private float swipeAccumulatedDistance = 0f;
+    private Vector2 lastPointerScreenPos;
+
+    private float gripTimer = 0f;
+    private float hazardTimer = 0f;
+
     private Vector3 originalScale;
-    private Color originalColor;
+    private Color originalColor = Color.white;
     private int defaultSortingOrder = 5;
 
     private float minConveyorX = -8.5f;
@@ -47,7 +78,13 @@ public class ItemInteractable : MonoBehaviour, IPointerDownHandler, IDragHandler
     private float maxConveyorY = -2.19f;
     private bool hasConveyorBounds = false;
 
+    private TrashBin currentHoveredBin;
     private static GameObject cachedConveyorObj;
+
+    public void MarkConsumed()
+    {
+        IsConsumed = true;
+    }
 
     private void Awake()
     {
@@ -55,13 +92,20 @@ public class ItemInteractable : MonoBehaviour, IPointerDownHandler, IDragHandler
         spriteRenderer = GetComponent<SpriteRenderer>();
         mainCam = Camera.main;
         originalScale = transform.localScale;
-        if (spriteRenderer != null) originalColor = spriteRenderer.color;
+        if (spriteRenderer != null)
+        {
+            originalColor = spriteRenderer.color;
+            defaultSortingOrder = spriteRenderer.sortingOrder;
+        }
 
-        if (category == ItemCategory.Organic || category == ItemCategory.RubberBand)
+        if (interactionType == InteractionType.DirectDrag ||
+            interactionType == InteractionType.SlipperyGrip ||
+            interactionType == InteractionType.CountdownHazard)
         {
             isReadyToDrag = true;
         }
 
+        hazardTimer = hazardDuration;
         CalculateConveyorBounds();
     }
 
@@ -73,7 +117,7 @@ public class ItemInteractable : MonoBehaviour, IPointerDownHandler, IDragHandler
         GameObject obj = GameObject.Find("conveyor");
         if (obj != null) { cachedConveyorObj = obj; return obj; }
 
-        // 2. Cari dengan nama "conveyor (1)" (jika Unity otomatis menambahkan angka duplikasi)
+        // 2. Cari dengan nama "conveyor (1)"
         obj = GameObject.Find("conveyor (1)");
         if (obj != null) { cachedConveyorObj = obj; return obj; }
 
@@ -152,33 +196,43 @@ public class ItemInteractable : MonoBehaviour, IPointerDownHandler, IDragHandler
         }
     }
 
+    private bool IsInteractionBlocked()
+    {
+        if (IsConsumed) return true;
+        if (CoreGameManager.Instance != null && (CoreGameManager.Instance.IsPaused || CoreGameManager.Instance.IsGameOver))
+        {
+            return true;
+        }
+        return false;
+    }
+
     private void Update()
     {
-        if (CoreGameManager.Instance != null && CoreGameManager.Instance.IsPaused)
+        if (IsConsumed) return;
+
+        if (CoreGameManager.Instance != null && (CoreGameManager.Instance.IsPaused || CoreGameManager.Instance.IsGameOver))
         {
             if (isDragging)
             {
                 isDragging = false;
+                ClearBinHover();
                 SnapToNearestConveyorSlot2D();
-
-                if (CursorManager.Instance != null)
-                    CursorManager.Instance.SetNormalCursor();
-                if (CharacterAnimationController.Instance != null)
-                    CharacterAnimationController.Instance.SetInteracting(false);
+                ResetDragVisualAndControllers();
             }
             isHolding = false;
+            isSwiping = false;
             return;
         }
 
-        // Petunjuk visual: Tisu bergetar ringan setelah tap ke-1 sebagai tanda sudah setengah terlepas
-        if (category == ItemCategory.WetTissue && tapCount == 1 && !isReadyToDrag)
+        // Petunjuk visual: DoubleTap bergetar ringan setelah tap ke-1 sebagai tanda sudah setengah terlepas
+        if (interactionType == InteractionType.DoubleTap && tapCount == 1 && !isReadyToDrag)
         {
             float wiggleAngle = Mathf.Sin(Time.time * 35f) * 8f;
             transform.rotation = Quaternion.Euler(0f, 0f, wiggleAngle);
         }
 
-        // Petunjuk visual & progres Hold untuk Tusuk Sate
-        if (category == ItemCategory.Skewer && isHolding && !isReadyToDrag)
+        // Petunjuk visual & progres Hold
+        if (interactionType == InteractionType.Hold && isHolding && !isReadyToDrag)
         {
             holdTimer += Time.deltaTime;
             float progress = Mathf.Clamp01(holdTimer / holdDurationRequired);
@@ -195,13 +249,114 @@ public class ItemInteractable : MonoBehaviour, IPointerDownHandler, IDragHandler
                 StartDragging();
             }
         }
+
+        // Mekanik Genggaman Terbatas (SlipperyGrip): hitung durasi genggaman saat sedang di-drag
+        if (interactionType == InteractionType.SlipperyGrip && isDragging)
+        {
+            UpdateSlipperyGrip();
+        }
+
+        // Mekanik Target Prioritas (CountdownHazard): hitung mundur bahaya ledakan di sabuk
+        if (interactionType == InteractionType.CountdownHazard)
+        {
+            UpdateCountdownHazard();
+        }
+    }
+
+    private void UpdateSlipperyGrip()
+    {
+        gripTimer -= Time.deltaTime;
+        float ratioRemaining = Mathf.Clamp01(gripTimer / Mathf.Max(0.01f, maxGripDuration));
+
+        if (ratioRemaining < 0.45f)
+        {
+            float wobbleAngle = Mathf.Sin(Time.time * 45f) * 10f;
+            transform.rotation = Quaternion.Euler(0f, 0f, wobbleAngle);
+            if (spriteRenderer != null)
+            {
+                spriteRenderer.color = Color.Lerp(originalColor, new Color(1f, 0.7f, 0.2f), 1f - (ratioRemaining / 0.45f));
+            }
+        }
+
+        if (gripTimer <= 0f)
+        {
+            ForceReleaseSlipperyGrip();
+        }
+    }
+
+    private void ForceReleaseSlipperyGrip()
+    {
+        isDragging = false;
+        ClearBinHover();
+        ResetDragVisualAndControllers();
+        SnapToNearestConveyorSlot2D();
+
+        if (CoreGameManager.Instance != null)
+        {
+            CoreGameManager.Instance.PlaySFX(interactClip);
+            CoreGameManager.Instance.ShowFloatingText(transform.position, "Licin!", new Color(1f, 0.65f, 0f));
+        }
+    }
+
+    private void UpdateCountdownHazard()
+    {
+        hazardTimer -= Time.deltaTime;
+        float urgency = 1f - Mathf.Clamp01(hazardTimer / Mathf.Max(0.1f, hazardDuration));
+        float blinkSpeed = Mathf.Lerp(5f, 18f, urgency);
+        float flash = Mathf.PingPong(Time.time * blinkSpeed, 1f);
+
+        if (spriteRenderer != null)
+        {
+            spriteRenderer.color = Color.Lerp(originalColor, Color.red, flash * (0.5f + 0.5f * urgency));
+        }
+
+        if (!isDragging)
+        {
+            transform.localScale = originalScale * (1f + flash * 0.1f * urgency);
+        }
+
+        if (hazardTimer <= 0f)
+        {
+            TriggerHazardExplosion();
+        }
+    }
+
+    private void TriggerHazardExplosion()
+    {
+        if (IsConsumed) return;
+        MarkConsumed();
+
+        isDragging = false;
+        isHolding = false;
+        ClearBinHover();
+        ResetDragVisualAndControllers();
+
+        if (CoreGameManager.Instance != null)
+        {
+            CoreGameManager.Instance.TakeDamage(explosionDamage);
+            CoreGameManager.Instance.ShowFloatingText(transform.position, "MELEDAK!", Color.red);
+        }
+
+        Destroy(gameObject);
     }
 
     public void OnPointerDown(PointerEventData eventData)
     {
-        if (CoreGameManager.Instance != null && CoreGameManager.Instance.IsPaused) return;
+        if (IsInteractionBlocked()) return;
 
-        if (category == ItemCategory.WetTissue && !isReadyToDrag)
+        if (interactionType == InteractionType.SwipeSplit)
+        {
+            isSwiping = true;
+            swipeAccumulatedDistance = 0f;
+            lastPointerScreenPos = eventData.position;
+            if (CoreGameManager.Instance != null) CoreGameManager.Instance.PlaySFX(interactClip);
+
+            if (CharacterAnimationController.Instance != null)
+                CharacterAnimationController.Instance.SetInteracting(true);
+            return;
+        }
+
+        if (interactionType == InteractionType.DoubleTap && !isReadyToDrag)
         {
             tapCount++;
             if (CoreGameManager.Instance != null) CoreGameManager.Instance.PlaySFX(interactClip);
@@ -219,7 +374,7 @@ public class ItemInteractable : MonoBehaviour, IPointerDownHandler, IDragHandler
                 StartDragging();
             }
         }
-        else if (category == ItemCategory.Skewer && !isReadyToDrag)
+        else if (interactionType == InteractionType.Hold && !isReadyToDrag)
         {
             isHolding = true;
             holdTimer = 0f;
@@ -230,13 +385,33 @@ public class ItemInteractable : MonoBehaviour, IPointerDownHandler, IDragHandler
         }
         else if (isReadyToDrag)
         {
+            if (CoreGameManager.Instance != null) CoreGameManager.Instance.PlaySFX(interactClip);
             StartDragging();
         }
     }
 
     public void OnDrag(PointerEventData eventData)
     {
-        if (CoreGameManager.Instance != null && CoreGameManager.Instance.IsPaused) return;
+        if (IsInteractionBlocked()) return;
+
+        if (interactionType == InteractionType.SwipeSplit)
+        {
+            if (!isSwiping) return;
+
+            swipeAccumulatedDistance += Vector2.Distance(lastPointerScreenPos, eventData.position);
+            lastPointerScreenPos = eventData.position;
+
+            float progress = Mathf.Clamp01(swipeAccumulatedDistance / Mathf.Max(1f, swipeThresholdDistance));
+            transform.localScale = Vector3.Lerp(originalScale, originalScale * 1.15f, progress);
+            transform.rotation = Quaternion.Euler(0f, 0f, Mathf.Sin(progress * Mathf.PI * 4f) * 10f);
+
+            if (swipeAccumulatedDistance >= swipeThresholdDistance)
+            {
+                TriggerSwipeSplit();
+            }
+            return;
+        }
+
         if (!isReadyToDrag || !isDragging) return;
 
         if (mainCam == null) mainCam = Camera.main;
@@ -245,21 +420,88 @@ public class ItemInteractable : MonoBehaviour, IPointerDownHandler, IDragHandler
         Vector3 worldPos = mainCam.ScreenToWorldPoint(eventData.position);
         worldPos.z = 0f;
         transform.position = worldPos;
+
+        // Perbarui efek hover pada tong sampah terdekat
+        Collider2D nearestBinCol = FindNearestTrashBinColliderAt(transform.position);
+        TrashBin hoveredBin = nearestBinCol != null ? GetTrashBinComponent(nearestBinCol) : null;
+        UpdateBinHover(hoveredBin);
+    }
+
+    private void TriggerSwipeSplit()
+    {
+        if (IsConsumed) return;
+        MarkConsumed();
+
+        isSwiping = false;
+        ResetDragVisualAndControllers();
+
+        if (CoreGameManager.Instance != null)
+        {
+            CoreGameManager.Instance.PlaySFX(interactClip);
+            CoreGameManager.Instance.ShowFloatingText(transform.position, "Terpisah!", Color.cyan);
+        }
+
+        SpawnSplitPiece(splitPrefabA, -splitHorizontalSpread, defaultSortingOrder);
+        SpawnSplitPiece(splitPrefabB, splitHorizontalSpread, defaultSortingOrder + 1);
+
+        Destroy(gameObject);
+    }
+
+    private void SpawnSplitPiece(GameObject prefab, float xOffset, int sortingOrder)
+    {
+        if (prefab == null) return;
+
+        float spawnX = Mathf.Clamp(transform.position.x + xOffset, minConveyorX, maxConveyorX);
+        float spawnY = Mathf.Clamp(transform.position.y, minConveyorY, maxConveyorY);
+
+        GameObject pieceObj = Instantiate(prefab, new Vector3(spawnX, spawnY, 0f), Quaternion.identity);
+
+        ItemInteractable pieceInteractable = pieceObj.GetComponent<ItemInteractable>();
+        if (pieceInteractable != null)
+        {
+            pieceInteractable.defaultSortingOrder = sortingOrder;
+            pieceInteractable.SnapToNearestConveyorSlot2D();
+        }
+        else
+        {
+            SpriteRenderer sr = pieceObj.GetComponent<SpriteRenderer>();
+            if (sr != null) sr.sortingOrder = sortingOrder;
+        }
     }
 
     public void OnPointerUp(PointerEventData eventData)
     {
+        if (IsConsumed) return;
+
         isHolding = false;
         holdTimer = 0f;
+
+        if (interactionType == InteractionType.SwipeSplit)
+        {
+            isSwiping = false;
+            swipeAccumulatedDistance = 0f;
+            ResetDragVisualAndControllers();
+            return;
+        }
 
         if (CharacterAnimationController.Instance != null)
             CharacterAnimationController.Instance.SetInteracting(false);
 
-        if (CoreGameManager.Instance != null && CoreGameManager.Instance.IsPaused) return;
+        if (CoreGameManager.Instance != null && (CoreGameManager.Instance.IsPaused || CoreGameManager.Instance.IsGameOver))
+        {
+            if (isDragging)
+            {
+                isDragging = false;
+                ClearBinHover();
+                ResetDragVisualAndControllers();
+                SnapToNearestConveyorSlot2D();
+            }
+            return;
+        }
 
         if (!isReadyToDrag)
         {
-            if (category == ItemCategory.Skewer)
+            if (interactionType == InteractionType.Hold)
             {
                 transform.localScale = originalScale;
                 if (spriteRenderer != null) spriteRenderer.color = originalColor;
@@ -268,20 +510,24 @@ public class ItemInteractable : MonoBehaviour, IPointerDownHandler, IDragHandler
         }
 
         isDragging = false;
+        ClearBinHover();
+        ResetDragVisualAndControllers();
 
-        if (CursorManager.Instance != null)
-            CursorManager.Instance.SetNormalCursor();
-
-        Collider2D hitTrashBin = Physics2D.OverlapCircle(transform.position, 0.35f, trashBinLayer);
-
+        Collider2D hitTrashBin = FindNearestTrashBinColliderAt(transform.position);
         if (hitTrashBin != null)
         {
-            HandleDroppedInTrashBin();
+            HandleDroppedInTrashBin(hitTrashBin);
+            return;
         }
-        else
+
+        BiodigesterReceiver hitDigester = FindBiodigesterAt(transform.position);
+        if (hitDigester != null)
         {
-            SnapToNearestConveyorSlot2D();
+            hitDigester.ProcessItem(this);
+            return;
         }
+
+        SnapToNearestConveyorSlot2D();
     }
 
     private void StartDragging()
@@ -291,11 +537,99 @@ public class ItemInteractable : MonoBehaviour, IPointerDownHandler, IDragHandler
         transform.localScale = originalScale * 1.2f;
         if (spriteRenderer != null) spriteRenderer.sortingOrder = 30;
 
+        if (interactionType == InteractionType.SlipperyGrip)
+        {
+            gripTimer = maxGripDuration;
+        }
+
         if (CursorManager.Instance != null)
             CursorManager.Instance.SetDragCursor();
 
         if (CharacterAnimationController.Instance != null)
             CharacterAnimationController.Instance.SetInteracting(true);
+    }
+
+    private void ResetDragVisualAndControllers()
+    {
+        transform.localScale = originalScale;
+        transform.rotation = Quaternion.identity;
+        if (spriteRenderer != null && interactionType != InteractionType.CountdownHazard)
+        {
+            spriteRenderer.color = originalColor;
+        }
+
+        if (CursorManager.Instance != null)
+            CursorManager.Instance.SetNormalCursor();
+
+        if (CharacterAnimationController.Instance != null)
+            CharacterAnimationController.Instance.SetInteracting(false);
+    }
+
+    private Collider2D FindNearestTrashBinColliderAt(Vector2 pos)
+    {
+        Collider2D[] hits = Physics2D.OverlapCircleAll(pos, dropDetectRadius, trashBinLayer);
+        if (hits == null || hits.Length == 0) return null;
+
+        Collider2D nearest = null;
+        float minDst = float.MaxValue;
+        for (int i = 0; i < hits.Length; i++)
+        {
+            if (hits[i] == null) continue;
+            float dst = Vector2.Distance(pos, hits[i].ClosestPoint(pos));
+            if (dst < minDst)
+            {
+                minDst = dst;
+                nearest = hits[i];
+            }
+        }
+        return nearest;
+    }
+
+    private TrashBin GetTrashBinComponent(Collider2D col)
+    {
+        if (col == null) return null;
+        TrashBin bin = col.GetComponent<TrashBin>();
+        if (bin == null) bin = col.GetComponentInParent<TrashBin>();
+        return bin;
+    }
+
+    private BiodigesterReceiver FindBiodigesterAt(Vector2 pos)
+    {
+        Collider2D[] hits = Physics2D.OverlapCircleAll(pos, dropDetectRadius);
+        for (int i = 0; i < hits.Length; i++)
+        {
+            if (hits[i] == null || hits[i].gameObject == gameObject) continue;
+            BiodigesterReceiver receiver = hits[i].GetComponent<BiodigesterReceiver>();
+            if (receiver == null) receiver = hits[i].GetComponentInParent<BiodigesterReceiver>();
+            if (receiver != null) return receiver;
+        }
+        return null;
+    }
+
+    private void UpdateBinHover(TrashBin newHoveredBin)
+    {
+        if (currentHoveredBin == newHoveredBin) return;
+
+        if (currentHoveredBin != null)
+        {
+            currentHoveredBin.SetHovered(false);
+        }
+
+        currentHoveredBin = newHoveredBin;
+
+        if (currentHoveredBin != null)
+        {
+            currentHoveredBin.SetHovered(true);
+        }
+    }
+
+    private void ClearBinHover()
+    {
+        if (currentHoveredBin != null)
+        {
+            currentHoveredBin.SetHovered(false);
+            currentHoveredBin = null;
+        }
     }
 
     private void SnapToNearestConveyorSlot2D()
@@ -411,7 +745,7 @@ public class ItemInteractable : MonoBehaviour, IPointerDownHandler, IDragHandler
         for (int i = 0; i < allItems.Length; i++)
         {
             ItemInteractable other = allItems[i];
-            if (other == null || other == this) continue;
+            if (other == null || other == this || other.IsConsumed) continue;
             if (other.itemMovement != null && other.itemMovement.isBeingDragged) continue;
 
             float dst = Vector2.Distance(other.transform.position, candidate);
@@ -423,30 +757,133 @@ public class ItemInteractable : MonoBehaviour, IPointerDownHandler, IDragHandler
         return minDst;
     }
 
-    private void HandleDroppedInTrashBin()
+    private void HandleDroppedInTrashBin(Collider2D binCollider)
     {
+        MarkConsumed();
+
         if (CoreGameManager.Instance != null)
         {
-            if (category == ItemCategory.Organic)
+            TrashBin bin = GetTrashBinComponent(binCollider);
+
+            if (wasteCategory == WasteCategory.Organik)
             {
                 CoreGameManager.Instance.ModifyScore(-scoreValue);
                 CoreGameManager.Instance.PlaySFX(penaltyDropClip);
-                CoreGameManager.Instance.ShowFloatingText(transform.position, "-" + scoreValue, Color.red);
+                CoreGameManager.Instance.ShowFloatingText(transform.position, "Organik ke Biodigester!", Color.red);
             }
-            else
+            else if (bin == null || bin.AcceptedCategory == wasteCategory)
             {
+                // Valid jika tong sesuai kategori (atau fallback jika scene masih memakai tong tunggal lama)
                 CoreGameManager.Instance.ModifyScore(scoreValue);
                 CoreGameManager.Instance.PlaySFX(validDropClip);
                 CoreGameManager.Instance.ShowFloatingText(transform.position, "+" + scoreValue, Color.green);
             }
+            else
+            {
+                int penalty = (wasteCategory == WasteCategory.B3) ? scoreValue * 2 : scoreValue;
+                CoreGameManager.Instance.ModifyScore(-penalty);
+                CoreGameManager.Instance.PlaySFX(penaltyDropClip);
+                CoreGameManager.Instance.ShowFloatingText(transform.position, GetWrongBinText(wasteCategory, penalty), Color.red);
+            }
+        }
+
+        Vector3 shrinkTarget = binCollider != null ? binCollider.bounds.center : transform.position;
+        ConsumeWithShrink(shrinkTarget);
+    }
+
+    /// <summary>
+    /// Memainkan animasi item mengecil dan tertarik masuk ke target (tong sampah atau biodigester) sebelum dihancurkan.
+    /// </summary>
+    public void ConsumeWithShrink(Vector3 targetWorldPos)
+    {
+        MarkConsumed();
+
+        if (isDragging || isHolding || isSwiping)
+        {
+            ResetDragVisualAndControllers();
+        }
+
+        isDragging = false;
+        isHolding = false;
+        isSwiping = false;
+        ClearBinHover();
+
+        if (itemMovement != null)
+        {
+            itemMovement.isBeingDragged = true;
+        }
+
+        if (TryGetComponent<Collider2D>(out Collider2D col))
+        {
+            col.enabled = false;
+        }
+
+        if (consumeShrinkDuration <= 0.01f)
+        {
+            Destroy(gameObject);
+            return;
+        }
+
+        StartCoroutine(ShrinkAndDestroyRoutine(targetWorldPos));
+    }
+
+    private IEnumerator ShrinkAndDestroyRoutine(Vector3 targetWorldPos)
+    {
+        Vector3 startPos = transform.position;
+        Vector3 targetPos = new Vector3(targetWorldPos.x, targetWorldPos.y, startPos.z);
+        Vector3 pullTarget = Vector3.Lerp(startPos, targetPos, consumePullFactor);
+        Vector3 startScale = transform.localScale;
+        Color startColor = spriteRenderer != null ? spriteRenderer.color : Color.white;
+
+        float elapsed = 0f;
+        while (elapsed < consumeShrinkDuration)
+        {
+            if (CoreGameManager.Instance != null && CoreGameManager.Instance.IsPaused)
+            {
+                yield return null;
+                continue;
+            }
+
+            elapsed += Time.deltaTime;
+            float t = Mathf.Clamp01(elapsed / consumeShrinkDuration);
+            float eased = t * t;
+
+            transform.position = Vector3.Lerp(startPos, pullTarget, eased);
+            transform.localScale = Vector3.Lerp(startScale, Vector3.zero, eased);
+
+            if (spriteRenderer != null)
+            {
+                Color c = startColor;
+                c.a = Mathf.Lerp(startColor.a, 0.25f, eased);
+                spriteRenderer.color = c;
+            }
+
+            yield return null;
         }
 
         Destroy(gameObject);
     }
 
+    private string GetWrongBinText(WasteCategory expectedCategory, int penalty)
+    {
+        switch (expectedCategory)
+        {
+            case WasteCategory.Anorganik:
+                return $"Harus Tong Kuning! (-{penalty})";
+            case WasteCategory.B3:
+                return $"Harus Tong Merah B3! (-{penalty})";
+            case WasteCategory.Residu:
+                return $"Harus Tong Abu-abu! (-{penalty})";
+            default:
+                return $"-{penalty}";
+        }
+    }
+
     private void OnDestroy()
     {
-        if (isDragging || isHolding)
+        ClearBinHover();
+
+        if (isDragging || isHolding || isSwiping)
         {
             if (CursorManager.Instance != null)
                 CursorManager.Instance.SetNormalCursor();

@@ -10,10 +10,23 @@ using UnityEngine.InputSystem;
 
 public class CoreGameManager : MonoBehaviour
 {
+    private static readonly int GlowColorId = Shader.PropertyToID("_GlowColor");
+
     public static CoreGameManager Instance { get; private set; }
     public bool IsPaused { get; private set; } = false;
+    public bool IsGameOver => isGameOver;
+    public float CurrentBeltSpeed { get; private set; } = 2.5f;
 
-    [Header("Aturan Ronde")]
+    [Header("Sistem Difficulty & Stage")]
+    [SerializeField] private DifficultyPreset defaultDifficulty;
+    [SerializeField] private Animator conveyorAnimator;
+    [SerializeField] private float referenceAnimBeltSpeed = 2.5f;
+    [SerializeField] private Image backgroundImage;
+    [SerializeField] private GameObject binAnorganikObject;
+    [SerializeField] private GameObject binResiduObject;
+    [SerializeField] private GameObject binB3Object;
+
+    [Header("Aturan Ronde (Fallback jika tanpa Preset)")]
     [SerializeField] private float roundDuration = 120f;
     [SerializeField] private float targetEnergy = 100f;
     [SerializeField] private int maxHealth = 3;
@@ -27,11 +40,35 @@ public class CoreGameManager : MonoBehaviour
     [Header("Referensi UI Pause")]
     [SerializeField] private GameObject pausePanel;
     [SerializeField] private GameObject pauseButton;
+    [SerializeField] private PauseBlurController pauseBlurController;
 
     [Header("Referensi UI Layar Akhir")]
     [SerializeField] private GameObject endGamePanel;
     [SerializeField] private TextMeshProUGUI resultTitleText;
     [SerializeField] private TextMeshProUGUI reportDetailText;
+    [SerializeField] private Color winTitleColor = new Color(0.2f, 0.9f, 0.35f, 1f);
+    [SerializeField] private Color loseTitleColor = new Color(1f, 0.25f, 0.25f, 1f);
+    [SerializeField] private bool syncResultTitleGlow = true;
+    [SerializeField, Range(0f, 1f)] private float resultTitleGlowAlpha = 0.75f;
+    [SerializeField] private GameObject endGameExitButton;
+    [SerializeField] private GameObject endGameRestartButton;
+    [SerializeField] private GameObject endGameContinueButton;
+    [SerializeField] private Vector2 endGameLeftButtonPos = new Vector2(-80f, -70f);
+    [SerializeField] private Vector2 endGameRightButtonPos = new Vector2(80f, -70f);
+
+    [System.Serializable]
+    private struct EndGameStarSlot
+    {
+        public Image starImage;
+        public Sprite filledSprite;
+        public Sprite emptySprite;
+    }
+
+    [Header("Sistem Bintang Layar Akhir")]
+    [SerializeField] private int minScoreForStar = 1500;
+    [SerializeField] private EndGameStarSlot[] endGameStarSlots;
+    [SerializeField] private Sprite defaultFilledStarSprite;
+    [SerializeField] private Sprite defaultEmptyStarSprite;
 
     [Header("Referensi Manager & Audio")]
     [SerializeField] private SpawnerManager spawnerManager;
@@ -60,19 +97,74 @@ public class CoreGameManager : MonoBehaviour
     private bool isGameOver = false;
     private bool isFlashingDamage = false;
     private Vector3 originalCameraPos;
+    private DifficultyPreset activeDifficulty;
 
     private void Awake()
     {
         if (Instance == null) Instance = this;
-        else Destroy(gameObject);
+        else
+        {
+            Destroy(gameObject);
+            return;
+        }
 
         Time.timeScale = 1f;
         IsPaused = false;
+
+        activeDifficulty = DifficultyContext.SelectedPreset != null
+            ? DifficultyContext.SelectedPreset
+            : defaultDifficulty;
+
+        ApplyActiveDifficulty();
+    }
+
+    private void ApplyActiveDifficulty()
+    {
+        if (activeDifficulty == null)
+        {
+            CurrentBeltSpeed = referenceAnimBeltSpeed;
+            return;
+        }
+
+        roundDuration = activeDifficulty.roundDuration;
+        targetEnergy = activeDifficulty.targetEnergy;
+        maxHealth = activeDifficulty.maxHealth;
+        if (activeDifficulty.minScoreForBonusStar > 0)
+        {
+            minScoreForStar = activeDifficulty.minScoreForBonusStar;
+        }
+        CurrentBeltSpeed = activeDifficulty.baseBeltSpeed;
+
+        if (backgroundImage != null && activeDifficulty.stageBackgroundSprite != null)
+        {
+            backgroundImage.sprite = activeDifficulty.stageBackgroundSprite;
+        }
+
+        if (bgmSource != null && activeDifficulty.stageBgm != null)
+        {
+            bgmSource.clip = activeDifficulty.stageBgm;
+            if (!bgmSource.isPlaying) bgmSource.Play();
+        }
+
+        if (binAnorganikObject != null) binAnorganikObject.SetActive(activeDifficulty.enableAnorganikBin);
+        if (binResiduObject != null) binResiduObject.SetActive(activeDifficulty.enableResiduBin);
+        if (binB3Object != null) binB3Object.SetActive(activeDifficulty.enableB3Bin);
+
+        if (spawnerManager != null)
+        {
+            spawnerManager.ApplyDifficulty(activeDifficulty);
+        }
     }
 
     private void Start()
     {
         if (Camera.main != null) originalCameraPos = Camera.main.transform.position;
+
+        if (conveyorAnimator == null)
+        {
+            GameObject conv = ItemInteractable.FindConveyorObject();
+            if (conv != null) conveyorAnimator = conv.GetComponent<Animator>();
+        }
 
         currentTime = roundDuration;
         currentHealth = maxHealth;
@@ -89,10 +181,14 @@ public class CoreGameManager : MonoBehaviour
         if (pausePanel != null) pausePanel.SetActive(false);
         if (pauseButton != null) pauseButton.SetActive(true);
 
+        if (pauseBlurController == null) pauseBlurController = FindAnyObjectByType<PauseBlurController>();
+        if (pauseBlurController != null) pauseBlurController.ResetImmediate();
+
         if (digesterVisual == null) digesterVisual = FindAnyObjectByType<DigesterEnergyVisual>();
         if (digesterVisual != null) digesterVisual.SetEnergy(currentEnergy, targetEnergy);
         else if (DigesterEnergyVisual.Instance != null) DigesterEnergyVisual.Instance.SetEnergy(currentEnergy, targetEnergy);
 
+        UpdateBeltSpeedAndAnimation();
         UpdateReactorLight();
         UpdateHUD();
         UpdateTimerUI();
@@ -106,6 +202,8 @@ public class CoreGameManager : MonoBehaviour
         }
 
         if (isGameOver || IsPaused) return;
+
+        UpdateBeltSpeedAndAnimation();
 
         currentTime -= Time.deltaTime;
         if (currentTime <= 0f)
@@ -122,6 +220,24 @@ public class CoreGameManager : MonoBehaviour
         }
 
         UpdateTimerUI();
+    }
+
+    private void UpdateBeltSpeedAndAnimation()
+    {
+        if (activeDifficulty != null)
+        {
+            float energyProgress = Mathf.Clamp01(currentEnergy / Mathf.Max(1f, targetEnergy));
+            CurrentBeltSpeed = Mathf.Lerp(activeDifficulty.baseBeltSpeed, activeDifficulty.maxBeltSpeed, energyProgress);
+        }
+        else if (spawnerManager != null)
+        {
+            CurrentBeltSpeed = SpawnerManager.GlobalConveyorSpeed;
+        }
+
+        if (conveyorAnimator != null && referenceAnimBeltSpeed > 0f)
+        {
+            conveyorAnimator.speed = CurrentBeltSpeed / referenceAnimBeltSpeed;
+        }
     }
 
     private bool IsEscapePressed()
@@ -165,6 +281,7 @@ public class CoreGameManager : MonoBehaviour
         Time.timeScale = 0f;
 
         if (pausePanel != null) pausePanel.SetActive(true);
+        if (pauseBlurController != null) pauseBlurController.SetBlurActive(true);
         //if (pauseButton != null) pauseButton.SetActive(false);
         if (bgmSource != null) bgmSource.Pause();
     }
@@ -177,6 +294,7 @@ public class CoreGameManager : MonoBehaviour
         Time.timeScale = 1f;
 
         if (pausePanel != null) pausePanel.SetActive(false);
+        if (pauseBlurController != null) pauseBlurController.SetBlurActive(false);
         if (pauseButton != null) pauseButton.SetActive(true);
         if (bgmSource != null) bgmSource.UnPause();
     }
@@ -301,11 +419,14 @@ public class CoreGameManager : MonoBehaviour
         isGameOver = true;
         IsPaused = false;
         Time.timeScale = 1f;
+        CurrentBeltSpeed = 0f;
 
+        if (conveyorAnimator != null) conveyorAnimator.speed = 0f;
         if (spawnerManager != null) spawnerManager.StopSpawning();
         if (bgmSource != null) bgmSource.pitch = 1.0f;
         if (pauseButton != null) pauseButton.SetActive(false);
         if (pausePanel != null) pausePanel.SetActive(false);
+        if (pauseBlurController != null) pauseBlurController.SetBlurActive(endGamePanel != null);
 
         PlaySFX(isWin ? winClip : loseClip);
 
@@ -313,19 +434,113 @@ public class CoreGameManager : MonoBehaviour
         {
             endGamePanel.SetActive(true);
             if (resultTitleText != null)
+            {
+                Color titleColor = isWin ? winTitleColor : loseTitleColor;
                 resultTitleText.text = isWin ? "MISI BERHASIL!" : "OPERASI GAGAL";
+                resultTitleText.color = titleColor;
+                ApplyResultTitleGlow(titleColor);
+            }
 
-            float wasteSavedKg = organicProcessedCount * 0.5f;
-            int housesPowered = Mathf.FloorToInt(currentEnergy / 10f);
+            UpdateEndGameStars(isWin);
+
+            if (isWin)
+            {
+                ConfigureEndGameButton(endGameRestartButton, true, endGameLeftButtonPos);
+                ConfigureEndGameButton(endGameContinueButton, true, endGameRightButtonPos);
+                ConfigureEndGameButton(endGameExitButton, false, endGameLeftButtonPos);
+            }
+            else
+            {
+                ConfigureEndGameButton(endGameExitButton, true, endGameLeftButtonPos);
+                ConfigureEndGameButton(endGameRestartButton, true, endGameRightButtonPos);
+                ConfigureEndGameButton(endGameContinueButton, false, endGameRightButtonPos);
+            }
 
             if (reportDetailText != null)
             {
-                reportDetailText.text = $"{reason}\n\n" +
-                                        $"--- LAPORAN FASILITAS (SDGs) ---\n" +
-                                        $"• Limbah Organik Terolah: {wasteSavedKg:F1} kg (SDG 12 & 13)\n" +
-                                        $"• Rumah Teraliri Listrik Biogas: {housesPowered} Rumah (SDG 7)\n" +
-                                        $"• Skor Akhir: {currentScore}";
+                reportDetailText.text = BuildReportDetailText(isWin);
             }
+        }
+    }
+
+    private string BuildReportDetailText(bool isWin)
+    {
+        int earnedStars = CalculateEarnedStars(isWin);
+        bool hasEnergyTarget = isWin && currentEnergy >= targetEnergy;
+        bool hasScoreBonus = isWin && currentScore >= minScoreForStar;
+        bool hasFullHealth = isWin && currentHealth >= maxHealth;
+
+        return $"Bintang Diperoleh: {earnedStars}/3\n" +
+               $"- Target Energi ({Mathf.RoundToInt(currentEnergy)}/{Mathf.RoundToInt(targetEnergy)}): {FormatConditionStatus(hasEnergyTarget, "+1 Bintang", "Gagal")}\n" +
+               $"- Skor Minimal ({currentScore}/{minScoreForStar}): {FormatConditionStatus(hasScoreBonus, "+1 Bintang", "Belum")}\n" +
+               $"- Health Point Utuh ({currentHealth}/{maxHealth}): {FormatConditionStatus(hasFullHealth, "+1 Bintang", "Belum")}";
+    }
+
+    private static string FormatConditionStatus(bool achieved, string passLabel, string failLabel)
+    {
+        return achieved
+            ? $"<color=#1B7A2F>[{passLabel}]</color>"
+            : $"<color=#A82424>[{failLabel}]</color>";
+    }
+
+    private int CalculateEarnedStars(bool isWin)
+    {
+        if (!isWin) return 0;
+
+        int stars = 1; // Bintang dasar karena menang
+        if (currentScore >= minScoreForStar) stars++;
+        if (currentHealth >= maxHealth) stars++;
+        return Mathf.Clamp(stars, 0, 3);
+    }
+
+    private void UpdateEndGameStars(bool isWin)
+    {
+        if (endGameStarSlots == null) return;
+
+        int earnedStars = CalculateEarnedStars(isWin);
+        for (int i = 0; i < endGameStarSlots.Length; i++)
+        {
+            EndGameStarSlot slot = endGameStarSlots[i];
+            if (slot.starImage == null) continue;
+
+            bool isFilled = i < earnedStars;
+            Sprite targetSprite = isFilled
+                ? (slot.filledSprite != null ? slot.filledSprite : defaultFilledStarSprite)
+                : (slot.emptySprite != null ? slot.emptySprite : defaultEmptyStarSprite);
+
+            if (targetSprite != null)
+            {
+                slot.starImage.sprite = targetSprite;
+            }
+
+            slot.starImage.color = Color.white;
+        }
+    }
+
+    private void ApplyResultTitleGlow(Color titleColor)
+    {
+        if (!syncResultTitleGlow || resultTitleText == null) return;
+
+        Material titleMat = resultTitleText.fontMaterial;
+        if (titleMat == null) return;
+
+        titleMat.EnableKeyword("GLOW_ON");
+        if (titleMat.HasProperty(GlowColorId))
+        {
+            Color glowColor = titleColor;
+            glowColor.a = resultTitleGlowAlpha;
+            titleMat.SetColor(GlowColorId, glowColor);
+        }
+    }
+
+    private static void ConfigureEndGameButton(GameObject buttonObj, bool isActive, Vector2 anchoredPos)
+    {
+        if (buttonObj == null) return;
+
+        buttonObj.SetActive(isActive);
+        if (isActive && buttonObj.TryGetComponent<RectTransform>(out RectTransform rect))
+        {
+            rect.anchoredPosition = anchoredPos;
         }
     }
 
@@ -333,6 +548,7 @@ public class CoreGameManager : MonoBehaviour
     {
         Time.timeScale = 1f;
         IsPaused = false;
+        if (pauseBlurController != null) pauseBlurController.ResetImmediate();
         SceneManager.LoadScene(SceneManager.GetActiveScene().name);
     }
 
@@ -341,6 +557,7 @@ public class CoreGameManager : MonoBehaviour
     {
         Time.timeScale = 1f;
         IsPaused = false;
+        if (pauseBlurController != null) pauseBlurController.ResetImmediate();
         if (Application.CanStreamedLevelBeLoaded(overworldSceneName))
         {
             SceneManager.LoadScene(overworldSceneName);

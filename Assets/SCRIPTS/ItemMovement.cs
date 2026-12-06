@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class ItemMovement : MonoBehaviour
 {
-    [Header("Pengaturan Pergerakan")]
+    [Header("Pengaturan Pergerakan (Fallback)")]
     public float moveSpeed = 2.5f;
     [HideInInspector] public bool isBeingDragged = false;
 
@@ -10,7 +10,11 @@ public class ItemMovement : MonoBehaviour
     {
         if (!isBeingDragged)
         {
-            transform.Translate(Vector3.right * moveSpeed * Time.deltaTime);
+            float currentSpeed = CoreGameManager.Instance != null
+                ? CoreGameManager.Instance.CurrentBeltSpeed
+                : moveSpeed;
+
+            transform.Translate(Vector3.right * currentSpeed * Time.deltaTime);
         }
     }
 }

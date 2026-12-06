@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed1d04807694d3043ad30928aeccbff1, type: 3}
+  m_Name: Stage3_Market
+  m_EditorClassIdentifier: Assembly-CSharp::DifficultyPreset
+  difficultyName: Stage 3 - Pasar & Supermarket
+  roundDuration: 240
+  targetEnergy: 150
+  maxHealth: 3
+  minScoreForBonusStar: 2200
+  baseBeltSpeed: 2.6
+  maxBeltSpeed: 4
+  minSpawnDelay: 1.1
+  maxSpawnDelay: 2
+  contaminantChance: 0.5
+  organicPrefabs:
+  - {fileID: 1422409486258566365, guid: 07fa62cf63f33f84eb03eb8862473376, type: 3}
+  - {fileID: 1836670535195153201, guid: 040a426951553c345841de39607d838d, type: 3}
+  - {fileID: 2795286318789294317, guid: 2930e7fb9b86c4b4aab0a9f151b42c80, type: 3}
+  - {fileID: 4146613330751478059, guid: 40eb17acde82f084f941363ead4f8457, type: 3}
+  - {fileID: 7520943219553587947, guid: 4b67a04878ccbe74184c115182ad3c83, type: 3}
+  - {fileID: 7526356296134514250, guid: b3f7d72ef1f9b1c4ca3594b7f7e083d1, type: 3}
+  - {fileID: 1275771876926088104, guid: 8849bb89bbc11bf42871f34fab5e6b46, type: 3}
+  - {fileID: 2250949403954550209, guid: 8b298ed4211322848b99f06dcfe19ae7, type: 3}
+  - {fileID: 1387952326168792725, guid: 128799785ea3c8342bc8cee3c6179911, type: 3}
+  contaminantPrefabs:
+  - {fileID: 2515361439120153603, guid: a10c920e65e6f794cbf1394f19ebc868, type: 3}
+  - {fileID: 9118529999593953565, guid: e7f6cf8b4804d2945b98a17dbb800457, type: 3}
+  - {fileID: 8696135918303863234, guid: 07dbece6c6271bd448efb005c0ae4264, type: 3}
+  - {fileID: 6843473879759874443, guid: 4bab42fe263824340b9ddfb78cd2bd18, type: 3}
+  - {fileID: 1974037852589288868, guid: ef3d966c94a16f14c998c2684c00dde4, type: 3}
+  - {fileID: 3879761952782471057, guid: c16ef5ec62b28d94d9c65006f1c1a027, type: 3}
+  - {fileID: 6028202671105427985, guid: ac3f882ca51366c4ea370d36580b6222, type: 3}
+  - {fileID: 8636568042371407462, guid: ea53f2e6242ba4d438cb81327f77116f, type: 3}
+  - {fileID: 8771026102009025749, guid: a2bc4bc4f0696f746b3d8af58a0b4815, type: 3}
+  - {fileID: 7052284953757657687, guid: 5ec162e0204bf8243955d77a44574026, type: 3}
+  - {fileID: 4080574135241103128, guid: 4feabf00f3572154cb2325ee0d6fd517, type: 3}
+  - {fileID: 1348455465118417916, guid: d5394659797b5e442a54e8402410ec8b, type: 3}
+  - {fileID: 6595529994676672, guid: 296e2f90b83a1a140a17b06fa30cc9a0, type: 3}
+  stageBackgroundSprite: {fileID: 0}
+  stageBgm: {fileID: 0}
+  enableAnorganikBin: 1
+  enableResiduBin: 1
+  enableB3Bin: 1
