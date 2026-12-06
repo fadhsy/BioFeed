@@ -44,6 +44,19 @@ public class PlayerMovement25D : MonoBehaviour
         }
     }
 
+    private void Start()
+    {
+        if (DifficultyContext.HasReturnPosition)
+        {
+            transform.position = DifficultyContext.OverworldReturnPosition;
+            if (rb != null)
+            {
+                rb.linearVelocity = Vector3.zero;
+            }
+            DifficultyContext.ClearReturnPosition();
+        }
+    }
+
     private void Update()
     {
         ReadMovementInput();

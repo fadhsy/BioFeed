@@ -416,6 +416,8 @@ public class CoreGameManager : MonoBehaviour
 
     private void EndGame(bool isWin, string reason)
     {
+        if (isGameOver) return;
+
         isGameOver = true;
         IsPaused = false;
         Time.timeScale = 1f;
@@ -423,12 +425,21 @@ public class CoreGameManager : MonoBehaviour
 
         if (conveyorAnimator != null) conveyorAnimator.speed = 0f;
         if (spawnerManager != null) spawnerManager.StopSpawning();
-        if (bgmSource != null) bgmSource.pitch = 1.0f;
+        if (bgmSource != null)
+        {
+            bgmSource.pitch = 1.0f;
+            bgmSource.Stop();
+        }
         if (pauseButton != null) pauseButton.SetActive(false);
         if (pausePanel != null) pausePanel.SetActive(false);
         if (pauseBlurController != null) pauseBlurController.SetBlurActive(endGamePanel != null);
 
         PlaySFX(isWin ? winClip : loseClip);
+
+        if (isWin && activeDifficulty != null)
+        {
+            StageProgressManager.SaveStageResult(activeDifficulty, CalculateEarnedStars(true));
+        }
 
         if (endGamePanel != null)
         {

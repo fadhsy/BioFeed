@@ -12,6 +12,9 @@ EditorBuildSettings:
     path: Assets/Scenes/SplashScreen.unity
     guid: 7c2e660b09319454eb09caefb8523d23
   - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: f2edc713f9a6c5a4188a06c0e36a2f00
+  - enabled: 1
     path: Assets/Scenes/Overworld.unity
     guid: 920dc89a28e0dec47817e03c48baf8e8
   - enabled: 1
