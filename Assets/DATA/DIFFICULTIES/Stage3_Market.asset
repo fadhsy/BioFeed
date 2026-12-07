@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ed1d04807694d3043ad30928aeccbff1, type: 3}
   m_Name: Stage3_Market
   m_EditorClassIdentifier: Assembly-CSharp::DifficultyPreset
-  difficultyName: Stage 3 - Pasar & Supermarket
+  difficultyName: Medium-Hard
   roundDuration: 240
   targetEnergy: 150
   maxHealth: 3
@@ -46,8 +46,10 @@ MonoBehaviour:
   - {fileID: 4080574135241103128, guid: 4feabf00f3572154cb2325ee0d6fd517, type: 3}
   - {fileID: 1348455465118417916, guid: d5394659797b5e442a54e8402410ec8b, type: 3}
   - {fileID: 6595529994676672, guid: 296e2f90b83a1a140a17b06fa30cc9a0, type: 3}
-  stageBackgroundSprite: {fileID: 0}
-  stageBgm: {fileID: 0}
+  - {fileID: 8100000100, guid: 7b1e2f3a4c5d6e708192a3b4c5d6e7f1, type: 3}
+  - {fileID: 8200000100, guid: 7b1e2f3a4c5d6e708192a3b4c5d6e7f2, type: 3}
+  stageBackgroundSprite: {fileID: -7443756053782179069, guid: 039c91b54e9335241b8008fd3a86482c, type: 3}
+  stageBgm: {fileID: 8300000, guid: e821e2fe5010d3c49a022cb5b8e97d7d, type: 3}
   enableAnorganikBin: 1
   enableResiduBin: 1
   enableB3Bin: 1

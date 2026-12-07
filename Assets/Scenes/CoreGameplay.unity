@@ -2023,12 +2023,12 @@ MonoBehaviour:
   - {fileID: 4146613330751478059, guid: 40eb17acde82f084f941363ead4f8457, type: 3}
   - {fileID: 9035720354899059478, guid: 90f61f53140ef17488f79eb83030fde2, type: 3}
   contaminantPrefabs:
-  - {fileID: 2103362010318841951, guid: cf1e1a0762180f1458347a8614305658, type: 3}
-  - {fileID: 87631835459206461, guid: 501692cbb50412944a380723718d41ed, type: 3}
   - {fileID: 2515361439120153603, guid: a10c920e65e6f794cbf1394f19ebc868, type: 3}
   - {fileID: 9118529999593953565, guid: e7f6cf8b4804d2945b98a17dbb800457, type: 3}
   - {fileID: 8696135918303863234, guid: 07dbece6c6271bd448efb005c0ae4264, type: 3}
   - {fileID: 6843473879759874443, guid: 4bab42fe263824340b9ddfb78cd2bd18, type: 3}
+  - {fileID: 8100000100, guid: 7b1e2f3a4c5d6e708192a3b4c5d6e7f1, type: 3}
+  - {fileID: 8200000100, guid: 7b1e2f3a4c5d6e708192a3b4c5d6e7f2, type: 3}
   spawnPoint: {fileID: 67187978}
   startMinDelay: 1.5
   startMaxDelay: 3.2

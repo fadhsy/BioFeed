@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ed1d04807694d3043ad30928aeccbff1, type: 3}
   m_Name: Stage1_Kitchen
   m_EditorClassIdentifier: Assembly-CSharp::DifficultyPreset
-  difficultyName: Stage 1 - Dapur Rumah Tangga
+  difficultyName: Easy
   roundDuration: 180
   targetEnergy: 100
   maxHealth: 3

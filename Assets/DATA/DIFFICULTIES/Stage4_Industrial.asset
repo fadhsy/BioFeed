@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ed1d04807694d3043ad30928aeccbff1, type: 3}
   m_Name: Stage4_Industrial
   m_EditorClassIdentifier: Assembly-CSharp::DifficultyPreset
-  difficultyName: Stage 4 - Industri & Katering
+  difficultyName: Hard
   roundDuration: 240
   targetEnergy: 200
   maxHealth: 3
@@ -33,10 +33,14 @@ MonoBehaviour:
   - {fileID: 9118529999593953565, guid: e7f6cf8b4804d2945b98a17dbb800457, type: 3}
   - {fileID: 8696135918303863234, guid: 07dbece6c6271bd448efb005c0ae4264, type: 3}
   - {fileID: 6843473879759874443, guid: 4bab42fe263824340b9ddfb78cd2bd18, type: 3}
-  - {fileID: 2103362010318841951, guid: cf1e1a0762180f1458347a8614305658, type: 3}
-  - {fileID: 87631835459206461, guid: 501692cbb50412944a380723718d41ed, type: 3}
-  stageBackgroundSprite: {fileID: 0}
-  stageBgm: {fileID: 0}
+  - {fileID: 8771026102009025749, guid: a2bc4bc4f0696f746b3d8af58a0b4815, type: 3}
+  - {fileID: 7052284953757657687, guid: 5ec162e0204bf8243955d77a44574026, type: 3}
+  - {fileID: 1974037852589288868, guid: ef3d966c94a16f14c998c2684c00dde4, type: 3}
+  - {fileID: 8636568042371407462, guid: ea53f2e6242ba4d438cb81327f77116f, type: 3}
+  - {fileID: 8100000100, guid: 7b1e2f3a4c5d6e708192a3b4c5d6e7f1, type: 3}
+  - {fileID: 8200000100, guid: 7b1e2f3a4c5d6e708192a3b4c5d6e7f2, type: 3}
+  stageBackgroundSprite: {fileID: -7443756053782179069, guid: 039c91b54e9335241b8008fd3a86482c, type: 3}
+  stageBgm: {fileID: 8300000, guid: 51f8a84e9b7083e47a3eecba30d05ea2, type: 3}
   enableAnorganikBin: 1
   enableResiduBin: 1
   enableB3Bin: 1

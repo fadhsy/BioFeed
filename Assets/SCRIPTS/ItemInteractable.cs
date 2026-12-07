@@ -40,6 +40,12 @@ public class ItemInteractable : MonoBehaviour, IPointerDownHandler, IDragHandler
     [SerializeField] private float hazardDuration = 3.8f;
     [SerializeField] private int explosionDamage = 1;
 
+    [Header("Variasi Sprite Interaksi (Opsional)")]
+    [SerializeField] private Sprite normalSprite;
+    [SerializeField] private Sprite holdingSprite;
+    [SerializeField] private Sprite readySprite;
+    [SerializeField] private Sprite hazardWarningSprite;
+
     [Header("Slot Efek Suara (SFX)")]
     [SerializeField] private AudioClip interactClip;    // Suara saat tap / hold / swipe / licin
     [SerializeField] private AudioClip validDropClip;   // Suara saat kontaminan masuk tong sampah sesuai
@@ -96,6 +102,8 @@ public class ItemInteractable : MonoBehaviour, IPointerDownHandler, IDragHandler
         {
             originalColor = spriteRenderer.color;
             defaultSortingOrder = spriteRenderer.sortingOrder;
+            if (normalSprite == null) normalSprite = spriteRenderer.sprite;
+            else ApplySprite(normalSprite);
         }
 
         if (interactionType == InteractionType.DirectDrag ||
@@ -246,6 +254,7 @@ public class ItemInteractable : MonoBehaviour, IPointerDownHandler, IDragHandler
             {
                 isReadyToDrag = true;
                 if (spriteRenderer != null) spriteRenderer.color = originalColor;
+                ApplySprite(readySprite != null ? readySprite : holdingSprite);
                 StartDragging();
             }
         }
@@ -305,13 +314,30 @@ public class ItemInteractable : MonoBehaviour, IPointerDownHandler, IDragHandler
         float blinkSpeed = Mathf.Lerp(5f, 18f, urgency);
         float flash = Mathf.PingPong(Time.time * blinkSpeed, 1f);
 
-        if (spriteRenderer != null)
+        if (isDragging)
         {
-            spriteRenderer.color = Color.Lerp(originalColor, Color.red, flash * (0.5f + 0.5f * urgency));
+            ApplySprite(holdingSprite != null ? holdingSprite : (readySprite != null ? readySprite : normalSprite));
+            if (spriteRenderer != null)
+            {
+                spriteRenderer.color = Color.Lerp(originalColor, Color.red, flash * 0.35f * urgency);
+            }
         }
-
-        if (!isDragging)
+        else
         {
+            if (hazardWarningSprite != null && urgency >= 0.3f)
+            {
+                ApplySprite(flash >= 0.5f ? hazardWarningSprite : normalSprite);
+            }
+            else
+            {
+                ApplySprite(normalSprite);
+            }
+
+            if (spriteRenderer != null)
+            {
+                spriteRenderer.color = Color.Lerp(originalColor, Color.red, flash * (0.5f + 0.5f * urgency));
+            }
+
             transform.localScale = originalScale * (1f + flash * 0.1f * urgency);
         }
 
@@ -378,6 +404,7 @@ public class ItemInteractable : MonoBehaviour, IPointerDownHandler, IDragHandler
         {
             isHolding = true;
             holdTimer = 0f;
+            ApplySprite(holdingSprite);
             if (CoreGameManager.Instance != null) CoreGameManager.Instance.PlaySFX(interactClip);
 
             if (CharacterAnimationController.Instance != null)
@@ -505,6 +532,7 @@ public class ItemInteractable : MonoBehaviour, IPointerDownHandler, IDragHandler
             {
                 transform.localScale = originalScale;
                 if (spriteRenderer != null) spriteRenderer.color = originalColor;
+                ApplySprite(normalSprite);
             }
             return;
         }
@@ -557,12 +585,24 @@ public class ItemInteractable : MonoBehaviour, IPointerDownHandler, IDragHandler
         {
             spriteRenderer.color = originalColor;
         }
+        if (interactionType != InteractionType.Hold || !isReadyToDrag)
+        {
+            ApplySprite(normalSprite);
+        }
 
         if (CursorManager.Instance != null)
             CursorManager.Instance.SetNormalCursor();
 
         if (CharacterAnimationController.Instance != null)
             CharacterAnimationController.Instance.SetInteracting(false);
+    }
+
+    private void ApplySprite(Sprite targetSprite)
+    {
+        if (spriteRenderer != null && targetSprite != null && spriteRenderer.sprite != targetSprite)
+        {
+            spriteRenderer.sprite = targetSprite;
+        }
     }
 
     private Collider2D FindNearestTrashBinColliderAt(Vector2 pos)
